@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "ecosystems": [
+    {
+      "id": "spark",
+      "name": {
+        "en": "Spark Ecosystem",
+        "zh": "Spark 生态"
+      },
+      "order": 10,
+      "enabled": true
+    },
+    {
+      "id": "amc",
+      "name": {
+        "en": "AMC Ecosystem",
+        "zh": "AMC 生态"
+      },
+      "order": 20,
+      "enabled": true
+    },
+    {
+      "id": "fullon",
+      "name": {
+        "en": "FullOn Ecosystem",
+        "zh": "FullOn 生态"
+      },
+      "order": 30,
+      "enabled": true
+    }
+  ],
+  "tokens": {
+    "FLON": {
+      "ecosystems": [
+        "fullon"
+      ],
+      "tags": [
+        "native"
+      ]
+    }
+  }
+}

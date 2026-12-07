@@ -1,0 +1,14 @@
+# Changelog
+
+## 1.0.0 — 2026-12-07
+
+First versioned TrueDEX tokenlist release.
+
+- Include the existing reviewed FullOn asset contract and precision metadata.
+- Add a version 1 ecosystem catalog with Spark, AMC and FullOn sections.
+- Use explicit `enabled` flags to list/delist ecosystem sections without deleting token memberships or changing trading permissions.
+- Support localized names, ordering, optional local icons, multiple ecosystem memberships and token tags.
+- Initially classify FLON as native to FullOn. Spark and AMC memberships remain unassigned pending review.
+- Document the frontend snapshot synchronization and release process in ECOSYSTEMS.md.
+
+This is a data-only release. It does not deploy frontend, backend or contracts and does not enable production market making.

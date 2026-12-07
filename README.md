@@ -1,6 +1,8 @@
 # TrueDEX Token Listing
 Token Listing on TrueDEX
 
+Current version: **1.0.0**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
+
 在`TrueDEX`上币
 
 # Mandatory Requirements to List Your Token
