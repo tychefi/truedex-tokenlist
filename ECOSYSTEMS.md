@@ -6,6 +6,6 @@
 
 `tokens` 按币种符号维护 `ecosystems` 数组与 `tags` 数组，一个币种可属于多个生态。新增生态先注册目录，再标注经过审核的币种。未配置的币种仍出现在“全部生态”。不得仅因 BTC 在 Spark 流通就自动归为 Spark 原生币，也不得将所有 FullOn 映射资产归为 FullOn 原生资产。
 
-初始注册 Spark、AMC、FullOn 三个已启用入口；只确认 FLON 的 FullOn 原生归属。Spark、AMC 尚未审核币种，因此初始筛选为空；SING 等币种等待审核后补充。
+初始注册 Spark、AMC、FullOn 三个已启用入口；已确认 FLON、SING 的 FullOn 生态归属。Spark、AMC 尚未审核币种，因此初始筛选为空。
 
 前端同步：在 `truedex-webui` 运行 `node scripts/sync-ecosystems.mjs [ecosystems.json路径]`，默认读取相邻 `truedex.tokenlist/ecosystems.json`。同步后需要重新构建、发布前端。分类文件不存放资产合约、行情源或交易权限；这些配置独立管理。
