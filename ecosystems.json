@@ -2,6 +2,15 @@
   "version": 1,
   "ecosystems": [
     {
+      "id": "mainstream",
+      "name": {
+        "en": "Mainstream",
+        "zh": "主流"
+      },
+      "order": 5,
+      "enabled": true
+    },
+    {
       "id": "spark",
       "name": {
         "en": "Spark Ecosystem",
@@ -17,7 +26,7 @@
         "zh": "AMC 生态"
       },
       "order": 20,
-      "enabled": true
+      "enabled": false
     },
     {
       "id": "fullon",
@@ -41,6 +50,78 @@
     "SING": {
       "ecosystems": [
         "fullon"
+      ],
+      "tags": []
+    },
+    "BTC": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "ETH": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "BNB": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "SOL": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "LTC": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "BCH": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "XRP": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "ADA": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "DOT": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "TRX": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "AVAX": {
+      "ecosystems": [
+        "mainstream"
+      ],
+      "tags": []
+    },
+    "FIL": {
+      "ecosystems": [
+        "mainstream"
       ],
       "tags": []
     }
