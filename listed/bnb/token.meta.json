@@ -1,10 +1,10 @@
 {
     "symbol": "BNB",
     "name": "BNB",
-    "precision": 6,
+    "precision": 8,
     "total_supply": "200,000,000",
     "blockchain": "BNB Smart Chain",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2017-07-26",
     "issue_price": "0.15",
     "whitepaper": "",

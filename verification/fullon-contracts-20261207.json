@@ -1,0 +1,106 @@
+{
+  "endpoint": "https://n4.flon.network",
+  "chainId": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+  "checkedAtUTC": "2026-12-07T07:23:48.131805+00:00",
+  "headBlock": 15274971,
+  "targetContract": "flon.mtoken",
+  "stats": {
+    "ANIME": {
+      "exists": false
+    },
+    "APT": {
+      "exists": false
+    },
+    "AVAX": {
+      "exists": false
+    },
+    "BNB": {
+      "exists": true,
+      "precision": 8,
+      "supply": "100000.00000000 BNB",
+      "max_supply": "1000000000.00000000 BNB",
+      "issuer": "flonian"
+    },
+    "BTC": {
+      "exists": true,
+      "precision": 8,
+      "supply": "100.00000000 BTC",
+      "max_supply": "21000000.00000000 BTC",
+      "issuer": "flonian"
+    },
+    "CFX": {
+      "exists": false
+    },
+    "CKB": {
+      "exists": false
+    },
+    "DOGE": {
+      "exists": false
+    },
+    "DOT": {
+      "exists": false
+    },
+    "EAC": {
+      "exists": false
+    },
+    "EOS": {
+      "exists": false
+    },
+    "ETH": {
+      "exists": true,
+      "precision": 8,
+      "supply": "20000.00000000 ETH",
+      "max_supply": "10000000000.00000000 ETH",
+      "issuer": "flonian"
+    },
+    "FIL": {
+      "exists": false
+    },
+    "IP": {
+      "exists": false
+    },
+    "KSATS": {
+      "exists": false
+    },
+    "LUNA": {
+      "exists": false
+    },
+    "MEME": {
+      "exists": false
+    },
+    "NEAR": {
+      "exists": false
+    },
+    "OKB": {
+      "exists": false
+    },
+    "OKT": {
+      "exists": false
+    },
+    "ORDI": {
+      "exists": false
+    },
+    "PEPE": {
+      "exists": false
+    },
+    "RAY": {
+      "exists": false
+    },
+    "SHIB": {
+      "exists": false
+    },
+    "SOL": {
+      "exists": true,
+      "precision": 8,
+      "supply": "1000000.00000000 SOL",
+      "max_supply": "1000000000.00000000 SOL",
+      "issuer": "flonian"
+    },
+    "TON": {
+      "exists": false
+    },
+    "TRUMP": {
+      "exists": false
+    }
+  }
+}

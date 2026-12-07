@@ -1,10 +1,10 @@
 {
     "symbol": "ETH",
     "name": "以太坊",
-    "precision": 18,
+    "precision": 8,
     "total_supply": "120,206,615",
     "blockchain": "Ethereum",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2014-07-24",
     "issue_price": "0.3",
     "whitepaper": "https://ethereum.org/zh/whitepaper/",

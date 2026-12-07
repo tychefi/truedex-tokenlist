@@ -1,10 +1,10 @@
 {
     "symbol": "SOL",
     "name": "Solana",
-    "precision": 6,
+    "precision": 8,
     "total_supply": "564,361,416",
     "blockchain": "Solana",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2020-03-23",
     "issue_price": "0.22",
     "whitepaper": "https://solana.com/solana-whitepaper.pdf",
