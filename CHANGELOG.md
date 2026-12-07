@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1 — 2026-12-07
+
+- Classify SING into FullOn.
+- Add the reviewed Mainstream sector and its selected token memberships.
+- Disable the AMC entry while preserving its catalog definition.
+- Keep asset contract metadata and trading permissions unchanged.
+
 ## 1.0.0 — 2026-12-07
 
 First versioned TrueDEX tokenlist release.
