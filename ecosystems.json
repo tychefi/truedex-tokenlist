@@ -16,7 +16,7 @@
         "en": "Spark Ecosystem",
         "zh": "Spark 生态"
       },
-      "order": 10,
+      "order": 30,
       "enabled": true
     },
     {
@@ -34,7 +34,7 @@
         "en": "FullOn Ecosystem",
         "zh": "FullOn 生态"
       },
-      "order": 30,
+      "order": 10,
       "enabled": true
     }
   ],

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.3 — 2026-12-08
+
+- Swap FullOn and Spark ecosystem positions: enabled sectors now appear as Mainstream, FullOn, Spark.
+- Preserve all memberships and enabled flags.
+
 ## 1.0.2 — 2026-12-08
 
 - Synchronize bilingual metadata for 16 assets and 25 network representations from the FullOn HuFu registry snapshot.
