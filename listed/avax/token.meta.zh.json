@@ -2,9 +2,8 @@
     "symbol": "AVAX",
     "name": "Avalanche",
     "precision": 8,
-    "total_supply": "720,000,000",
     "blockchain": "Avalanche",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2020-09-22",
     "issue_price": "0.59",
     "whitepaper": "https://www.avalabs.org/whitepapers",
@@ -14,7 +13,16 @@
         "tg": "https://t.me/avalancheavax",
         "mdao": ""
     },
-    "description": "Avalanche 是一个开放源代码的区块链平台，提供了高度可扩展、快速且安全的解决方案，旨在优化去中心化应用 (dApps)、企业区块链解决方案和新一代金融资产。它采用了一种创新的共识机制，名为 Avalanche 协议，能够在几秒钟内完成交易确认，且不牺牲去中心化的原则。总的来说，Avalanche 的目标是成为一个能够促进全球数字资产和去中心化的应用交互的桥梁，创建和启动新的金融产品和服务。"
+    "description": "Avalanche 是一个开放源代码的区块链平台，提供了高度可扩展、快速且安全的解决方案，旨在优化去中心化应用 (dApps)、企业区块链解决方案和新一代金融资产。它采用了一种创新的共识机制，名为 Avalanche 协议，能够在几秒钟内完成交易确认，且不牺牲去中心化的原则。总的来说，Avalanche 的目标是成为一个能够促进全球数字资产和去中心化的应用交互的桥梁，创建和启动新的金融产品和服务。",
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "legacy_metadata": {
+        "total_supply": "720,000,000",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    }
 }
-
-

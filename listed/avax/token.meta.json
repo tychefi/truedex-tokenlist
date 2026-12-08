@@ -2,9 +2,8 @@
     "symbol": "AVAX",
     "name": "Avalanche",
     "precision": 8,
-    "total_supply": "720,000,000",
     "blockchain": "Avalanche",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2020-09-22",
     "issue_price": "0.59",
     "whitepaper": "https://www.avalabs.org/whitepapers",
@@ -14,5 +13,16 @@
         "tg": "https://t.me/avalancheavax",
         "mdao": ""
     },
-    "description": "Avalanche is an open-source blockchain platform that provides highly scalable, fast, and secure solutions aimed at optimizing decentralized applications (dApps), enterprise blockchain solutions, and next-generation financial assets. It utilizes an innovative consensus mechanism called the Avalanche protocol, which enables transaction confirmations in a matter of seconds without sacrificing decentralization principles. Overall, Avalanche aims to serve as a bridge for global digital asset and decentralized application interaction, facilitating the creation and launch of new financial products and services."
+    "description": "Avalanche is an open-source blockchain platform that provides highly scalable, fast, and secure solutions aimed at optimizing decentralized applications (dApps), enterprise blockchain solutions, and next-generation financial assets. It utilizes an innovative consensus mechanism called the Avalanche protocol, which enables transaction confirmations in a matter of seconds without sacrificing decentralization principles. Overall, Avalanche aims to serve as a bridge for global digital asset and decentralized application interaction, facilitating the creation and launch of new financial products and services.",
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "legacy_metadata": {
+        "total_supply": "720,000,000",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    }
 }

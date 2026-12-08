@@ -1,0 +1,25 @@
+{
+    "symbol": "ADA",
+    "name": "Cardano",
+    "precision": 8,
+    "blockchain": "Cardano",
+    "token_contract": "flon.mtoken",
+    "contacts": {
+        "web": "https://cardano.org/"
+    },
+    "description": "ADA 是 Cardano 区块链的原生货币，可在用户之间转移，也可委托给质押池参与网络质押。",
+    "metadata_source": {
+        "kind": "editorial-primary-sources",
+        "sources": [
+            "https://cardano.org/what-is-ada/"
+        ],
+        "reviewed_at": "2026-12-08T07:18:34.566269+00:00"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    }
+}

@@ -1,0 +1,25 @@
+{
+    "symbol": "LTC",
+    "name": "莱特币",
+    "precision": 8,
+    "blockchain": "Litecoin",
+    "token_contract": "flon.mtoken",
+    "contacts": {
+        "web": "https://litecoin.org/"
+    },
+    "description": "莱特币是开源的点对点数字货币。LTC 是 Litecoin 网络的原生资产，可用于无需中心化中介的价值转移。",
+    "metadata_source": {
+        "kind": "editorial-primary-sources",
+        "sources": [
+            "https://litecoin.com/what-is-litecoin"
+        ],
+        "reviewed_at": "2026-12-08T07:18:34.566269+00:00"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    }
+}

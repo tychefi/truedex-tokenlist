@@ -1,0 +1,110 @@
+{
+  "retrieved_at": "2026-12-08T07:18:34.566269+00:00",
+  "rpc": "https://n4.flon.network",
+  "contract": "flon.mtoken",
+  "table": "stat",
+  "results": {
+    "LTC": {
+      "rows": [
+        {
+          "supply": "0.00000000 LTC",
+          "max_supply": "1000000000.00000000 LTC",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "BCH": {
+      "rows": [
+        {
+          "supply": "0.00000000 BCH",
+          "max_supply": "1000000000.00000000 BCH",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "XRP": {
+      "rows": [
+        {
+          "supply": "0.00000000 XRP",
+          "max_supply": "1000000000.00000000 XRP",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "ADA": {
+      "rows": [
+        {
+          "supply": "0.00000000 ADA",
+          "max_supply": "1000000000.00000000 ADA",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "TRX": {
+      "rows": [
+        {
+          "supply": "0.00000000 TRX",
+          "max_supply": "1000000000.00000000 TRX",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "UNI": {
+      "rows": [
+        {
+          "supply": "0.00000000 UNI",
+          "max_supply": "1000000000.00000000 UNI",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "FTT": {
+      "rows": [
+        {
+          "supply": "0.00000000 FTT",
+          "max_supply": "1000000000.00000000 FTT",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "AVAX": {
+      "rows": [
+        {
+          "supply": "0.00000000 AVAX",
+          "max_supply": "1000000000.00000000 AVAX",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    },
+    "FIL": {
+      "rows": [
+        {
+          "supply": "0.00000000 FIL",
+          "max_supply": "1000000000.00000000 FIL",
+          "issuer": "flonian"
+        }
+      ],
+      "more": false,
+      "next_key": ""
+    }
+  },
+  "notes": [
+    "FullOn mapped-token precision only; supply is not underlying global circulating supply."
+  ]
+}

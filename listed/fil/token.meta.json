@@ -2,9 +2,8 @@
     "symbol": "FIL",
     "name": "Filecoin",
     "precision": 8,
-    "total_supply": "1,961,040,992",
     "blockchain": "Filecoin",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2020-10-15",
     "issue_price": "26.73",
     "whitepaper": "https://filecoin.io/filecoin.pdf",
@@ -14,5 +13,16 @@
         "tg": "https://t.me/Filecoin",
         "mdao": ""
     },
-    "description": "Filecoin is a distributed storage network that transforms file storage into an algorithmic marketplace, making storage and retrieval of files more open and optimized. Storage providers sell their unused disk space on the network and earn Filecoin tokens as rewards, while clients can use Filecoin tokens to purchase storage space or retrieve files from the network. Overall, Filecoin aims to establish a decentralized, efficient, and robust network to foster a more equitable market for data storage and retrieval."
+    "description": "Filecoin is a distributed storage network that transforms file storage into an algorithmic marketplace, making storage and retrieval of files more open and optimized. Storage providers sell their unused disk space on the network and earn Filecoin tokens as rewards, while clients can use Filecoin tokens to purchase storage space or retrieve files from the network. Overall, Filecoin aims to establish a decentralized, efficient, and robust network to foster a more equitable market for data storage and retrieval.",
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "legacy_metadata": {
+        "total_supply": "1,961,040,992",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    }
 }

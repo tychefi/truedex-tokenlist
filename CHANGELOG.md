@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.5 — 2026-12-08
+
+- Add English and Chinese profiles for LTC, BCH, XRP, ADA, TRX, UNI and FTT using primary-source descriptions.
+- Complete bilingual metadata coverage for all 16 current TrueDEX base assets and USDT.
+- Verify FullOn mapped-token contracts and precision for the seven new assets, AVAX and FIL using fresh stat-table evidence.
+- Move historical AVAX/FIL supply strings to legacy metadata; no circulating supply or live market cap is inferred.
+
 ## 1.0.4 — 2026-12-08
 
 - Shorten English sector names to Spark and FullOn.

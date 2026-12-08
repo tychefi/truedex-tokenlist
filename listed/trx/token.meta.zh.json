@@ -1,0 +1,25 @@
+{
+    "symbol": "TRX",
+    "name": "波场",
+    "precision": 8,
+    "blockchain": "TRON",
+    "token_contract": "flon.mtoken",
+    "contacts": {
+        "web": "https://tron.network/"
+    },
+    "description": "TRX 是 TRON（波场）网络的原生资产，用于价值转移、网络资源以及参与质押和投票。",
+    "metadata_source": {
+        "kind": "editorial-primary-sources",
+        "sources": [
+            "https://developers.tron.network/docs/token-standards-trx"
+        ],
+        "reviewed_at": "2026-12-08T07:18:34.566269+00:00"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    }
+}

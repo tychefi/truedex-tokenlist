@@ -2,9 +2,8 @@
     "symbol": "FIL",
     "name": "Filecoin",
     "precision": 8,
-    "total_supply": "1,961,040,992",
     "blockchain": "Filecoin",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2020-10-15",
     "issue_price": "26.73",
     "whitepaper": "https://filecoin.io/filecoin.pdf",
@@ -14,5 +13,16 @@
         "tg": "https://t.me/Filecoin",
         "mdao": ""
     },
-    "description": "Filecoin 是一种分布式存储网络，它将文件存储转变为了一个算法市场，使存储和检索文件变得更加开放和优化。存储提供者在网络上出售未使用的磁盘空间，获得 Filecoin 代币作为回报，而客户可以使用 Filecoin 代币购买存储空间或从网络中检索文件。总的来说，Filecoin 的目标是建立一个去中心化的、高效的和强大的网络，以促进更公平的数据存储和检索市场。"
+    "description": "Filecoin 是一种分布式存储网络，它将文件存储转变为了一个算法市场，使存储和检索文件变得更加开放和优化。存储提供者在网络上出售未使用的磁盘空间，获得 Filecoin 代币作为回报，而客户可以使用 Filecoin 代币购买存储空间或从网络中检索文件。总的来说，Filecoin 的目标是建立一个去中心化的、高效的和强大的网络，以促进更公平的数据存储和检索市场。",
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "legacy_metadata": {
+        "total_supply": "1,961,040,992",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    }
 }
