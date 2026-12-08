@@ -1,6 +1,6 @@
 # 交易对版块分类
 
-`ecosystems.json` 是审核后的版块目录与币种归属配置（包含主流及各生态）。前端发布时同步此文件，运行时不会根据行情来源、钱包网络或代币映射链推断分类。
+`ecosystems.json` 是审核后的版块目录与币种归属配置（包含主流及各生态）。前端运行时从 GitHub 读取此文件，并以 VERSION 判断已加载配置是否失效；不会根据行情来源、钱包网络或代币映射链推断分类。
 
 每个版块包含稳定的 `id`、多语言 `name`、排序 `order`、布尔值 `enabled`，以及可选的 `icon`（前端本地 `/ecosystems/<id>.svg`）。`enabled: true` 上架分类入口，`false` 下架入口。下架不删除归属关系、不隐藏“全部版块”中的币种，也不暂停交易；重新上架保留原归属。
 
@@ -8,6 +8,8 @@
 
 目录包含主流、Spark、AMC、FullOn 四个入口；主流、Spark、FullOn 已启用，AMC 暂停显示（`enabled: false`），保留归属配置。已确认 FLON、SING 的 FullOn 生态归属，Spark 尚未审核币种，筛选为空。
 
-前端同步：在 `truedex-webui` 运行 `node scripts/sync-ecosystems.mjs [ecosystems.json路径]`，默认读取相邻 `truedex.tokenlist/ecosystems.json`。同步后需要重新构建、发布前端。分类文件不存放资产合约、行情源或交易权限；这些配置独立管理。
+运行时读取：选择器打开时检查 VERSION；保持打开且页面可见时每 60 秒检查一次，窗口重新获得焦点时也检查。版本未变化时复用内存中的已校验配置；版本变化时下载配置并再次核对 VERSION。每次发布分类变更都必须升级 VERSION。加载失败时保留已加载版本并显示重试提示；首次加载失败不使用构建时旧分类。分类文件不存放资产合约、行情源或交易权限；这些配置独立管理。
+
+`node scripts/sync-ecosystems.mjs [ecosystems.json路径]` 仍可同步发布归档用的静态快照，但不再作为运行时兜底。运行时版块更新不需要重新构建前端；版块图标仍须预先部署为允许的本地资源。
 
 「主流 / Mainstream」是人工维护的知名公链代币版块，当前包含 BTC、ETH、BNB、SOL、LTC、BCH、XRP、ADA、DOT、TRX、AVAX、FIL。它不表示单一生态，也不因代币在某条映射链上流通而推断归属。应用治理币及交易所平台币不自动归入。前端以「全部 / 自选」与「全部版块 / 主流 / 各生态」两个独立维度取交集，交易能力在币对行单独标注。
