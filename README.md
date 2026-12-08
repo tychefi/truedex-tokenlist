@@ -1,7 +1,7 @@
 # TrueDEX Token Listing
 Token Listing on TrueDEX
 
-Current version: **1.0.10**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
+Current version: **1.0.11**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
 
 在`TrueDEX`上币
 
@@ -21,7 +21,7 @@ Current version: **1.0.10**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem con
 5. Commit changes and push them to your GitHub remote repo;
 6. Make a Pull Request (`PR`) to this project repo;
 7. Wait for this project admin to review and approve your `PR`. If need be, make the necessary changes requested by `TrueDEX` project admin.
-8. After your `PR` has been approved and merged into this project repo, your token will be listed on https://truedex.io
+8. After review, add an explicit entry to `markets.json` to request market visibility on https://truedex.io. A metadata profile alone does not list a market or enable trading.
 9. Additionally, the token project owner may be required to send `10K` tokens to `tyche.admin` for airdrops in `TycheFi Earn Pools`
 
 # 如何上币
@@ -32,7 +32,7 @@ Current version: **1.0.10**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem con
 5. 提交修改，并且推送到您自己的GitHub远端仓库;
 6. 创建一个合并请求(`PR`) 将您的修改可以合并进入到本项目仓库;
 7. 等待本项目仓库的管理员评审和批准您的合并请求 `PR`. 如果有必要，根据管理员的反馈做相应内容修改.
-8. 在您的合并请求`PR`被批准之后并成功合并进入本项目仓库，您的代币 https://truedex.io 上面完成上币。
+8. 资料审核合并后，仍须在 `markets.json` 中显式配置币对是否显示；收录资料不自动上架，也不自动开启交易。
 
 
 ## Example of Listed Tokens
@@ -52,3 +52,7 @@ See [MARKET_DATA.md](MARKET_DATA.md) for the HuFu mainnet registry synchronizati
 ## Runtime metadata
 
 `metadata.json` is the versioned aggregate of current-market and reviewed ecosystem-representative bilingual profiles. Regenerate it with `python3 scripts/build-metadata.py` after changing profiles and VERSION. Publish it together with VERSION and the matching `v<VERSION>` tag. Clients show validated local cache first and refresh asynchronously from the tagged aggregate after checking VERSION.
+
+## Market listing authority
+
+[`markets.json`](markets.json) defines reviewed market visibility and ordering. See [MARKETS.md](MARKETS.md) for runtime cache/version behavior, sector joins, backend market-data integration and migration acceptance. Profile collection, sector visibility and trading authorization are separate decisions.

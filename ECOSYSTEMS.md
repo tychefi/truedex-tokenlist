@@ -23,3 +23,7 @@ Membership now explicitly includes reviewed representative roles, not only nativ
 Native NEAR uses 24 decimals, stored in `native_asset.decimals`; historical Armonia contract/precision/supply are isolated under `legacy_metadata` and excluded from runtime fields. The primary `precision` field remains unset rather than mixing a mapped asset precision with native precision.
 
 The additional profiles and sectors do not add frontend market rows. Market discovery and trading availability remain owned by the backend catalog.
+
+## 币对显示清单
+
+币对列表、搜索及自选的候选集合由 [`markets.json`](markets.json) 中的 enabled 项决定，版块按 base 币种关联本文件的归属。收录资料或增加归属不自动上架；禁用版块不下架币对。详见 [MARKETS.md](MARKETS.md)。

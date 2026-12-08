@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "releaseVersion": "1.0.11",
+  "markets": [
+    {
+      "id": "sing.usdt",
+      "base": "SING",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 10
+    },
+    {
+      "id": "flon.usdt",
+      "base": "FLON",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 20
+    },
+    {
+      "id": "btc.usdt",
+      "base": "BTC",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 30
+    },
+    {
+      "id": "eth.usdt",
+      "base": "ETH",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 40
+    },
+    {
+      "id": "bnb.usdt",
+      "base": "BNB",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 50
+    },
+    {
+      "id": "ltc.usdt",
+      "base": "LTC",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 60
+    },
+    {
+      "id": "bch.usdt",
+      "base": "BCH",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 70
+    },
+    {
+      "id": "xrp.usdt",
+      "base": "XRP",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 80
+    },
+    {
+      "id": "ada.usdt",
+      "base": "ADA",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 90
+    },
+    {
+      "id": "dot.usdt",
+      "base": "DOT",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 100
+    },
+    {
+      "id": "sol.usdt",
+      "base": "SOL",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 110
+    },
+    {
+      "id": "trx.usdt",
+      "base": "TRX",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 120
+    },
+    {
+      "id": "avax.usdt",
+      "base": "AVAX",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 130
+    },
+    {
+      "id": "uni.usdt",
+      "base": "UNI",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 140
+    },
+    {
+      "id": "fil.usdt",
+      "base": "FIL",
+      "quote": "USDT",
+      "enabled": true,
+      "order": 150
+    },
+    {
+      "id": "arb.usdt",
+      "base": "ARB",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 160
+    },
+    {
+      "id": "cisum.usdt",
+      "base": "CISUM",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 170
+    },
+    {
+      "id": "muse.usdt",
+      "base": "MUSE",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 180
+    },
+    {
+      "id": "near.usdt",
+      "base": "NEAR",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 190
+    },
+    {
+      "id": "op.usdt",
+      "base": "OP",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 200
+    },
+    {
+      "id": "usdc.usdt",
+      "base": "USDC",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 210
+    },
+    {
+      "id": "wbnb.usdt",
+      "base": "WBNB",
+      "quote": "USDT",
+      "enabled": false,
+      "order": 220
+    }
+  ]
+}

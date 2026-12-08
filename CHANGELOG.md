@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.11 — 2026-12-08
+
+- Add an authoritative display-market catalog with explicit IDs, base/quote, enabled flags and ordering.
+- Enable the 15 reviewed existing pairs; keep seven metadata-only candidate pairs disabled. FTT is absent.
+- Generate profile coverage from the market catalog and sector membership instead of a hardcoded base list.
+- Add strict cross-file validation and consumer integration guidance for cache-first asynchronous loading.
+- Trading authorization and price data remain backend-owned. Frontend/backend adoption and deployment are separate.
+
 ## 1.0.10 — 2026-12-08
 
 - Remove FTT English/Chinese profiles and exclude FTT from the generated runtime metadata catalog.
