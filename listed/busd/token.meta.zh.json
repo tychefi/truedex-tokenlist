@@ -1,0 +1,42 @@
+{
+    "symbol": "BUSD",
+    "name": "Binance-Peg BUSD Token (BUSD)",
+    "precision": 18,
+    "blockchain": "binance-smart-chain",
+    "token_contract": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+    "contacts": {},
+    "description": "binance-smart-chain 主网资产 BUSD。HuFu 配置中的合约为 0xe9e7cea3dedca5984780bafc599bd69add087d56，精度为 18 位。",
+    "icon_uri": "https://cdn.hufu.io/dapp/e729486fba723536b9d7536e284b8ef6.png",
+    "asset_representations": [
+        {
+            "id": 56001036,
+            "chain_name": "binance-smart-chain",
+            "chain_id": 56,
+            "symbol": "BUSD",
+            "token_name": "Binance-Peg BUSD Token (BUSD)",
+            "contract_address": "0xe9e7cea3dedca5984780bafc599bd69add087d56",
+            "decimals": 18,
+            "icon_uri": "https://cdn.hufu.io/dapp/e729486fba723536b9d7536e284b8ef6.png",
+            "token_type": 2,
+            "token_id": "binance-usd",
+            "source_id": 1036,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            56001036
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "Global asset identity/circulating supply is not established by this registry. Do not infer from symbol or wrapped-token supply."
+    }
+}

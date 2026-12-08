@@ -2,7 +2,6 @@
     "symbol": "BTC",
     "name": "Bitcoin",
     "precision": 8,
-    "total_supply": "21,000,000",
     "blockchain": "Bitcoin",
     "token_contract": "flon.mtoken",
     "issue_date": "2008-10-31",
@@ -14,5 +13,51 @@
         "tg": "",
         "mdao": ""
     },
-    "description": "Bitcoin is a cryptocurrency and a payment system that was first proposed in 2008 by an anonymous person or group of people under the name Satoshi Nakamoto. Bitcoin is decentralized and not subject to government or central authority control. The first bitcoins were created in 2009. Nakamoto is estimated to have mined about one million bitcoins before disappearing in 2010 when he handed the network alert key and control of the code repository over to Gavin Andresen, who later became the lead developer at the Bitcoin Foundation, the nonprofit organization in charge of developing and promoting the Bitcoin network."
+    "description": "Bitcoin is a cryptocurrency and a payment system that was first proposed in 2008 by an anonymous person or group of people under the name Satoshi Nakamoto. Bitcoin is decentralized and not subject to government or central authority control. The first bitcoins were created in 2009. Nakamoto is estimated to have mined about one million bitcoins before disappearing in 2010 when he handed the network alert key and control of the code repository over to Gavin Andresen, who later became the lead developer at the Bitcoin Foundation, the nonprofit organization in charge of developing and promoting the Bitcoin network.",
+    "icon_uri": "https://cdn.hufu.io/images/app/66ad3d953c45eefd139ec05dab80772d.jpg",
+    "legacy_metadata": {
+        "total_supply": "21,000,000",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 48439,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "BTC",
+            "token_name": "BTC",
+            "contract_address": "flon.mtoken",
+            "decimals": 8,
+            "icon_uri": "https://cdn.hufu.io/images/app/66ad3d953c45eefd139ec05dab80772d.jpg",
+            "token_type": 4,
+            "token_id": "bitcoin",
+            "source_id": 48439,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48439
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "coingecko_id": "bitcoin",
+        "id_source": "hufu.config::assettokens.token_id",
+        "scope": "underlying-global-asset",
+        "status": "mapped-not-fetched"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
 }

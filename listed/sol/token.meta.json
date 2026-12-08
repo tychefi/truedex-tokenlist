@@ -2,7 +2,6 @@
     "symbol": "SOL",
     "name": "Solana",
     "precision": 8,
-    "total_supply": "564,361,416",
     "blockchain": "Solana",
     "token_contract": "flon.mtoken",
     "issue_date": "2020-03-23",
@@ -14,5 +13,51 @@
         "tg": "https://t.me/solana",
         "mdao": ""
     },
-    "description": "Solana is a high-performance blockchain platform committed to providing fast, secure, and scalable solutions for decentralized applications and cryptocurrencies. The platform utilizes an innovative consensus algorithm called Proof of History (PoH) that can handle tens of thousands of transactions per second (TPS) while maintaining decentralization and security. Overall, Solana aims to achieve mass adoption of blockchain through its unique technological advantages, catering to various complex decentralized applications and global financial systems."
+    "description": "Solana is a high-performance blockchain platform committed to providing fast, secure, and scalable solutions for decentralized applications and cryptocurrencies. The platform utilizes an innovative consensus algorithm called Proof of History (PoH) that can handle tens of thousands of transactions per second (TPS) while maintaining decentralization and security. Overall, Solana aims to achieve mass adoption of blockchain through its unique technological advantages, catering to various complex decentralized applications and global financial systems.",
+    "icon_uri": "https://cdn.hufu.io/images/app/cf360289edcc3be67707f7b458eb5cf6.png",
+    "legacy_metadata": {
+        "total_supply": "564,361,416",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 48445,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "SOL",
+            "token_name": "SOL",
+            "contract_address": "flon.mtoken",
+            "decimals": 8,
+            "icon_uri": "https://cdn.hufu.io/images/app/cf360289edcc3be67707f7b458eb5cf6.png",
+            "token_type": 4,
+            "token_id": "solana",
+            "source_id": 48445,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48445
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "coingecko_id": "solana",
+        "id_source": "hufu.config::assettokens.token_id",
+        "scope": "underlying-global-asset",
+        "status": "mapped-not-fetched"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
 }

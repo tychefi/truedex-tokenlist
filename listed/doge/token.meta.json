@@ -2,7 +2,6 @@
     "symbol": "DOGE",
     "name": "Dogecoin",
     "precision": 6,
-    "total_supply": "142,144,436,383",
     "blockchain": "Dogechain",
     "token_contract": "amax.mtoken",
     "issue_date": "2013-12-06",
@@ -14,5 +13,42 @@
         "tg": "",
         "mdao": ""
     },
-    "description": "Dogecoin is a peer-to-peer cryptocurrency based on a Shiba Inu meme that went viral on social media. At first, Dogecoin was created in jest at other cryptocurrency projects that were being launched at the time, but it quickly grew a devoted fan base that discovered and developed new use cases around the token. It is regarded as the first \"meme coin.\" While the native token, DOGE, was initially developed without any specific utility, its use as a digital currency has increased over the years. As of September 2022, over 2,000 merchants across the globe accepted DOGE as payment."
+    "description": "Dogecoin is a peer-to-peer cryptocurrency based on a Shiba Inu meme that went viral on social media. At first, Dogecoin was created in jest at other cryptocurrency projects that were being launched at the time, but it quickly grew a devoted fan base that discovered and developed new use cases around the token. It is regarded as the first \"meme coin.\" While the native token, DOGE, was initially developed without any specific utility, its use as a digital currency has increased over the years. As of September 2022, over 2,000 merchants across the globe accepted DOGE as payment.",
+    "icon_uri": "https://cdn.hufu.io/dapp/6bb4bf629a4cf5d0c2d0ad3973e9d7bf.png",
+    "legacy_metadata": {
+        "total_supply": "142,144,436,383",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 56001027,
+            "chain_name": "binance-smart-chain",
+            "chain_id": 56,
+            "symbol": "DOGE",
+            "token_name": "Binance-Peg Dogecoin (DOGE)",
+            "contract_address": "0xba2ae424d960c26247dd6c32edc70b295c744c43",
+            "decimals": 8,
+            "icon_uri": "https://cdn.hufu.io/dapp/6bb4bf629a4cf5d0c2d0ad3973e9d7bf.png",
+            "token_type": 2,
+            "token_id": "binance-peg-dogecoin",
+            "source_id": 1027,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            56001027
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "Global asset identity/circulating supply is not established by this registry. Do not infer from symbol or wrapped-token supply."
+    }
 }

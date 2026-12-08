@@ -2,7 +2,6 @@
     "symbol": "ETH",
     "name": "Ethereum",
     "precision": 8,
-    "total_supply": "120,206,615",
     "blockchain": "Ethereum",
     "token_contract": "flon.mtoken",
     "issue_date": "2014-07-24",
@@ -14,5 +13,51 @@
         "tg": "",
         "mdao": ""
     },
-    "description": "Ethereum (ETH) is a decentralized blockchain network. Its native coin, Ether (ETH), serves as a digital payment method and a software platform for creating and deploying decentralized applications (DApps) and smart contracts. As the second-largest cryptocurrency by market capitalization, Ethereum has transformed the industry by introducing smart contract functionality, enabling users and developers to access emerging sectors like decentralized finance (DeFi). Ethereum has facilitated the development of multi-billion dollar industries, including DeFi, play-to-earn crypto gaming, and the popular NFT market. Ether (ETH) is the native token of the Ethereum blockchain. It is used for paying transaction fees on the network, provide staking rewards after Ethereum moved to PoS, and serves as a currency exchange for digital assets such as NFTs. Ethereum has introduced token standards like ERC-20, ERC-721, and ERC-1155, which have facilitated the creation of fungible and non-fungible tokens. These standards have played a significant role in the growth of various industries, particularly the NFT market. The Ethereum Virtual Machine (EVM) is a vital component of the Ethereum blockchain, serving as the environment where Ethereum accounts and smart contracts reside. It functions as a decentralized computer, executing millions of projects maintained by interconnected nodes running Ethereum clients.."
+    "description": "Ethereum (ETH) is a decentralized blockchain network. Its native coin, Ether (ETH), serves as a digital payment method and a software platform for creating and deploying decentralized applications (DApps) and smart contracts. As the second-largest cryptocurrency by market capitalization, Ethereum has transformed the industry by introducing smart contract functionality, enabling users and developers to access emerging sectors like decentralized finance (DeFi). Ethereum has facilitated the development of multi-billion dollar industries, including DeFi, play-to-earn crypto gaming, and the popular NFT market. Ether (ETH) is the native token of the Ethereum blockchain. It is used for paying transaction fees on the network, provide staking rewards after Ethereum moved to PoS, and serves as a currency exchange for digital assets such as NFTs. Ethereum has introduced token standards like ERC-20, ERC-721, and ERC-1155, which have facilitated the creation of fungible and non-fungible tokens. These standards have played a significant role in the growth of various industries, particularly the NFT market. The Ethereum Virtual Machine (EVM) is a vital component of the Ethereum blockchain, serving as the environment where Ethereum accounts and smart contracts reside. It functions as a decentralized computer, executing millions of projects maintained by interconnected nodes running Ethereum clients..",
+    "icon_uri": "https://cdn.hufu.io/dapp/5269ef83449b6246e9184f94587654ad.png",
+    "legacy_metadata": {
+        "total_supply": "120,206,615",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 48442,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "ETH",
+            "token_name": "ETH",
+            "contract_address": "flon.mtoken",
+            "decimals": 8,
+            "icon_uri": "https://cdn.hufu.io/dapp/5269ef83449b6246e9184f94587654ad.png",
+            "token_type": 4,
+            "token_id": "ethereum",
+            "source_id": 48442,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48442
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "coingecko_id": "ethereum",
+        "id_source": "hufu.config::assettokens.token_id",
+        "scope": "underlying-global-asset",
+        "status": "mapped-not-fetched"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
 }

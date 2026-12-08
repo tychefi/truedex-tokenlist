@@ -1,7 +1,7 @@
 # TrueDEX Token Listing
 Token Listing on TrueDEX
 
-Current version: **1.0.1**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
+Current version: **1.0.2**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
 
 在`TrueDEX`上币
 
@@ -44,3 +44,7 @@ Current version: **1.0.1**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem conf
 * [LGTZ](listed/lgtz/token.info.md) | [链改通证](listed/lgtz/token.info.zh.md)
 * [MBST](listed/mbst/token.info.md) | [百事通证](listed/mbst/token.info.zh.md)
 * [WMTZ](listed/wmtz/token.info.md) | [微苠通证](listed/wmtz/token.info.zh.md)
+
+## Metadata registry and market capitalization
+
+See [MARKET_DATA.md](MARKET_DATA.md) for the HuFu mainnet registry synchronization, cross-chain asset identities, supply caveats, and the proposed backend market-cap feed.

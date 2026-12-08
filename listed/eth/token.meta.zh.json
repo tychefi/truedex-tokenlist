@@ -2,7 +2,6 @@
     "symbol": "ETH",
     "name": "以太坊",
     "precision": 8,
-    "total_supply": "120,206,615",
     "blockchain": "Ethereum",
     "token_contract": "flon.mtoken",
     "issue_date": "2014-07-24",
@@ -14,5 +13,51 @@
         "tg": "",
         "mdao": ""
     },
-    "description": "以太坊 (ETH) 是一种去中心化的区块链网络。其原生代币 Ether (ETH) 既是数字支付方式，又是创建和部署去中心化应用 (DApps) 和智能合约的软件平台。作为市值第二大的加密货币，以太坊通过引入智能合约功能改变了行业格局，使用户和开发者能够进入去中心化金融 (DeFi) 等新兴领域。以太坊推动了包括 DeFi、玩赚加密游戏和热门的非同质化代币 (NFT) 市场在内的价值数十亿美元的行业的发展。Ether (ETH) 是以太坊区块链的原生代币。它用于支付网络上的交易手续费，提供 PoS 共识机制下的抵押奖励，并作为数字资产 (如NFT) 的货币交换媒介。以太坊引入了 ERC-20、ERC-721 和 ERC-1155 等代币标准，促进了可替代和非可替代代币的创建。这些标准在各个行业的增长中发挥了重要作用，尤其是 NFT 市场。以太坊虚拟机 (EVM) 是以太坊区块链的重要组成部分，作为以太坊账户和智能合约所驻留的环境。它充当一个分布式计算机，执行着由运行以太坊客户端的相互连接节点维护的数百万个项目。"
+    "description": "以太坊 (ETH) 是一种去中心化的区块链网络。其原生代币 Ether (ETH) 既是数字支付方式，又是创建和部署去中心化应用 (DApps) 和智能合约的软件平台。作为市值第二大的加密货币，以太坊通过引入智能合约功能改变了行业格局，使用户和开发者能够进入去中心化金融 (DeFi) 等新兴领域。以太坊推动了包括 DeFi、玩赚加密游戏和热门的非同质化代币 (NFT) 市场在内的价值数十亿美元的行业的发展。Ether (ETH) 是以太坊区块链的原生代币。它用于支付网络上的交易手续费，提供 PoS 共识机制下的抵押奖励，并作为数字资产 (如NFT) 的货币交换媒介。以太坊引入了 ERC-20、ERC-721 和 ERC-1155 等代币标准，促进了可替代和非可替代代币的创建。这些标准在各个行业的增长中发挥了重要作用，尤其是 NFT 市场。以太坊虚拟机 (EVM) 是以太坊区块链的重要组成部分，作为以太坊账户和智能合约所驻留的环境。它充当一个分布式计算机，执行着由运行以太坊客户端的相互连接节点维护的数百万个项目。",
+    "icon_uri": "https://cdn.hufu.io/dapp/5269ef83449b6246e9184f94587654ad.png",
+    "legacy_metadata": {
+        "total_supply": "120,206,615",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 48442,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "ETH",
+            "token_name": "ETH",
+            "contract_address": "flon.mtoken",
+            "decimals": 8,
+            "icon_uri": "https://cdn.hufu.io/dapp/5269ef83449b6246e9184f94587654ad.png",
+            "token_type": 4,
+            "token_id": "ethereum",
+            "source_id": 48442,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48442
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "coingecko_id": "ethereum",
+        "id_source": "hufu.config::assettokens.token_id",
+        "scope": "underlying-global-asset",
+        "status": "mapped-not-fetched"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
 }

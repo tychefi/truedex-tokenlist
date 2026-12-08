@@ -1,0 +1,115 @@
+{
+    "symbol": "USDT",
+    "name": "USDT",
+    "precision": 6,
+    "blockchain": "FullOn",
+    "token_contract": "flon.mtoken",
+    "contacts": {},
+    "description": "flon 主网资产 USDT。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
+    "icon_uri": "https://cdn.hufu.io/images/app/f3210d2a9d4509066f3543ebfaf03dfb.png",
+    "asset_representations": [
+        {
+            "id": 48437,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "USDT",
+            "token_name": "USDT",
+            "contract_address": "flon.mtoken",
+            "decimals": 6,
+            "icon_uri": "https://cdn.hufu.io/images/app/f3210d2a9d4509066f3543ebfaf03dfb.png",
+            "token_type": 4,
+            "token_id": "tether",
+            "source_id": 48437,
+            "is_main_network": 1,
+            "enabled": 1
+        },
+        {
+            "id": 1000001,
+            "chain_name": "ethereum",
+            "chain_id": 1,
+            "symbol": "USDT",
+            "token_name": "Tether USD (USDT)",
+            "contract_address": "0xdac17f958d2ee523a2206206994597c13d831ec7",
+            "decimals": 6,
+            "icon_uri": "https://cdn.hufu.io/dapp/51cfa0b02048b56d339c25d6e52d02fb.png",
+            "token_type": 2,
+            "token_id": "tether",
+            "source_id": 1,
+            "is_main_network": 1,
+            "enabled": 1
+        },
+        {
+            "id": 56001024,
+            "chain_name": "binance-smart-chain",
+            "chain_id": 56,
+            "symbol": "USDT",
+            "token_name": "Binance-Peg BUSD-T (BUSD-T)",
+            "contract_address": "0x55d398326f99059ff775485246999027b3197955",
+            "decimals": 18,
+            "icon_uri": "https://cdn.hufu.io/dapp/e8c3e3db2a01784f1a7d2a52a0b71473.png",
+            "token_type": 2,
+            "token_id": "tether",
+            "source_id": 1024,
+            "is_main_network": 1,
+            "enabled": 1
+        },
+        {
+            "id": 195007538,
+            "chain_name": "tron",
+            "chain_id": 195,
+            "symbol": "USDT",
+            "token_name": "Tether USD",
+            "contract_address": "TR7NHqjeKQxGTCi8q8ZY4pL8otSzgjLj6t",
+            "decimals": 6,
+            "icon_uri": "https://cdn.hufu.io/dapp/8b3f9354c457cf45f6a01fb0b764c64e.png",
+            "token_type": 2,
+            "token_id": "tether",
+            "source_id": 7538,
+            "is_main_network": 1,
+            "enabled": 1
+        },
+        {
+            "id": 501034328,
+            "chain_name": "solana",
+            "chain_id": 501,
+            "symbol": "USDT",
+            "token_name": "USDT",
+            "contract_address": "Es9vMFrzaCERmJfrF4H2FYD4KCoNkY11McCe8BenwNYB",
+            "decimals": 6,
+            "icon_uri": "https://cdn.hufu.io/images/app/d1223963df4102b53494133706044ee9.png",
+            "token_type": 2,
+            "token_id": "tether",
+            "source_id": 34328,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48437,
+            1000001,
+            56001024,
+            195007538,
+            501034328
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "coingecko_id": "tether",
+        "id_source": "hufu.config::assettokens.token_id",
+        "scope": "underlying-global-asset",
+        "status": "mapped-not-fetched"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 6,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
+}

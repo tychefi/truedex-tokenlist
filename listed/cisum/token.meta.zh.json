@@ -1,0 +1,49 @@
+{
+    "symbol": "CISUM",
+    "name": "CISUM",
+    "precision": 4,
+    "blockchain": "FullOn",
+    "token_contract": "cisum.token",
+    "contacts": {},
+    "description": "flon 主网资产 CISUM。HuFu 配置中的合约为 cisum.token，精度为 4 位。",
+    "icon_uri": "https://cdn.hufu.io/images/app/b1637b8d5a7e52d1fda8218d3b1ca691.png",
+    "asset_representations": [
+        {
+            "id": 48458,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "CISUM",
+            "token_name": "CISUM",
+            "contract_address": "cisum.token",
+            "decimals": 4,
+            "icon_uri": "https://cdn.hufu.io/images/app/b1637b8d5a7e52d1fda8218d3b1ca691.png",
+            "token_type": 4,
+            "token_id": " ",
+            "source_id": 48458,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48458
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "Global asset identity/circulating supply is not established by this registry. Do not infer from symbol or wrapped-token supply."
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "cisum.token",
+        "precision": 4,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
+}

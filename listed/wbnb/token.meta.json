@@ -1,0 +1,42 @@
+{
+    "symbol": "WBNB",
+    "name": "Wrapped BNB (WBNB)",
+    "precision": 18,
+    "blockchain": "binance-smart-chain",
+    "token_contract": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+    "contacts": {},
+    "description": "As the native coin of Binance Chain, BNB has multiple use cases: fueling transactions on the Chain, paying for transaction fees on Binance Exchange, making in-store payments, and many more.",
+    "icon_uri": "https://cdn.hufu.io/dapp/2589597838b8b4e9a4b99ba59dc4bd3a.png",
+    "asset_representations": [
+        {
+            "id": 56001025,
+            "chain_name": "binance-smart-chain",
+            "chain_id": 56,
+            "symbol": "WBNB",
+            "token_name": "Wrapped BNB (WBNB)",
+            "contract_address": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+            "decimals": 18,
+            "icon_uri": "https://cdn.hufu.io/dapp/2589597838b8b4e9a4b99ba59dc4bd3a.png",
+            "token_type": 2,
+            "token_id": "wbnb",
+            "source_id": 1025,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            56001025
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "Global asset identity/circulating supply is not established by this registry. Do not infer from symbol or wrapped-token supply."
+    }
+}

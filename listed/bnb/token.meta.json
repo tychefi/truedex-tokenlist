@@ -2,7 +2,6 @@
     "symbol": "BNB",
     "name": "BNB",
     "precision": 8,
-    "total_supply": "200,000,000",
     "blockchain": "BNB Smart Chain",
     "token_contract": "flon.mtoken",
     "issue_date": "2017-07-26",
@@ -14,5 +13,67 @@
         "tg": "https://t.me/BNBchaincommunity",
         "mdao": ""
     },
-    "description": "$BNB powers the Binance ecosystem and is the native asset of the Binance Chain. BNB is a cryptocurrency created in June 2017, launched during an ICO in July, and initially issued as an ERC-20 token. Designed to be used for a fee reduction on the Binance exchange, its scope was extended over the years."
+    "description": "$BNB powers the Binance ecosystem and is the native asset of the Binance Chain. BNB is a cryptocurrency created in June 2017, launched during an ICO in July, and initially issued as an ERC-20 token. Designed to be used for a fee reduction on the Binance exchange, its scope was extended over the years.",
+    "icon_uri": "https://cdn.hufu.io/dapp/7db0e52184177d96d84b3934cb6744d6.png",
+    "legacy_metadata": {
+        "total_supply": "200,000,000",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 48443,
+            "chain_name": "flon",
+            "chain_id": 0,
+            "symbol": "BNB",
+            "token_name": "BNB",
+            "contract_address": "flon.mtoken",
+            "decimals": 8,
+            "icon_uri": "https://cdn.hufu.io/dapp/7db0e52184177d96d84b3934cb6744d6.png",
+            "token_type": 4,
+            "token_id": "binancecoin",
+            "source_id": 48443,
+            "is_main_network": 1,
+            "enabled": 1
+        },
+        {
+            "id": 1000002,
+            "chain_name": "ethereum",
+            "chain_id": 1,
+            "symbol": "BNB",
+            "token_name": "BNB (BNB)",
+            "contract_address": "0xB8c77482e45F1F44dE1745F52C74426C631bDD52",
+            "decimals": 18,
+            "icon_uri": "https://cdn.hufu.io/dapp/2d1604ecb2dbef357f8b52073b77fb5d.png",
+            "token_type": 2,
+            "token_id": "binancecoin",
+            "source_id": 2,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            48443,
+            1000002
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "coingecko_id": "binancecoin",
+        "id_source": "hufu.config::assettokens.token_id",
+        "scope": "underlying-global-asset",
+        "status": "mapped-not-fetched"
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
 }

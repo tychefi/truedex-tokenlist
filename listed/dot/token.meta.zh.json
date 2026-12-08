@@ -1,10 +1,9 @@
 {
     "symbol": "DOT",
     "name": "Polkadot",
-    "precision": 6,
-    "total_supply": "1,416,795,014",
+    "precision": 8,
     "blockchain": "polkadot",
-    "token_contract": "amax.mtoken",
+    "token_contract": "flon.mtoken",
     "issue_date": "2020-8-22",
     "issue_price": "2.5",
     "whitepaper": "",
@@ -14,5 +13,49 @@
         "tg": "https://t.me/PolkadotOfficial",
         "mdao": ""
     },
-    "description": "Polkadot 通常被称为“区块链中的区块链”，是 2020 年 5 月推出的下一代 Layer-0 协议和开源区块链，以实现安全、有弹性和公平的 Web3 这一更广阔的愿景。DOT 是其原生代币和治理代币。"
+    "description": "Polkadot 通常被称为“区块链中的区块链”，是 2020 年 5 月推出的下一代 Layer-0 协议和开源区块链，以实现安全、有弹性和公平的 Web3 这一更广阔的愿景。DOT 是其原生代币和治理代币。",
+    "icon_uri": "https://cdn.hufu.io/dapp/25e35283282f5c746bc52969c782ccfe.png",
+    "legacy_metadata": {
+        "total_supply": "1,416,795,014",
+        "supply_warning": "Historical unverified value; not current circulating supply and not suitable for market-cap calculations."
+    },
+    "asset_representations": [
+        {
+            "id": 56001030,
+            "chain_name": "binance-smart-chain",
+            "chain_id": 56,
+            "symbol": "DOT",
+            "token_name": "Binance-Peg Polkadot Token (DOT)",
+            "contract_address": "0x7083609fce4d1d8dc0c979aab8c869ea2c873402",
+            "decimals": 18,
+            "icon_uri": "https://cdn.hufu.io/dapp/25e35283282f5c746bc52969c782ccfe.png",
+            "token_type": 2,
+            "token_id": "binance-peg-polkadot",
+            "source_id": 1030,
+            "is_main_network": 1,
+            "enabled": 1
+        }
+    ],
+    "metadata_source": {
+        "kind": "fullon-contract-registry",
+        "contract": "hufu.config",
+        "table": "assettokens",
+        "registry_chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "record_ids": [
+            56001030
+        ],
+        "rpc": "https://n4.flon.network",
+        "retrieved_at": "2026-12-08T03:19:24.842887+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "Global asset identity/circulating supply is not established by this registry. Do not infer from symbol or wrapped-token supply."
+    },
+    "fullon_asset": {
+        "chain_id": "d4019d7d8633a337973408c6c00e5c4888933ad1b6ce10edddea8145317d8d12",
+        "contract": "flon.mtoken",
+        "precision": 8,
+        "verification_source": "chain token stat table",
+        "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    }
 }

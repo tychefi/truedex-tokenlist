@@ -1,5 +1,14 @@
 # Changelog
 
+## 1.0.2 — 2026-12-08
+
+- Synchronize bilingual metadata for 16 assets and 25 network representations from the FullOn HuFu registry snapshot.
+- Add 10 token profiles, registry icons, source provenance and verified FullOn contract precision metadata.
+- Preserve historical supply values under legacy metadata and document their limitations for market-cap calculations.
+- Record six reviewed CoinGecko identity mappings; live market data remains unconnected.
+- Include registry verification evidence and market-data integration guidance.
+- Keep ecosystem classifications unchanged. This data-only release does not deploy frontend, backend or contracts.
+
 ## 1.0.1 — 2026-12-08
 
 - Classify SING into FullOn.
