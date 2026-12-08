@@ -13,7 +13,7 @@
     {
       "id": "spark",
       "name": {
-        "en": "Spark Ecosystem",
+        "en": "Spark",
         "zh": "Spark 生态"
       },
       "order": 30,
@@ -31,7 +31,7 @@
     {
       "id": "fullon",
       "name": {
-        "en": "FullOn Ecosystem",
+        "en": "FullOn",
         "zh": "FullOn 生态"
       },
       "order": 10,

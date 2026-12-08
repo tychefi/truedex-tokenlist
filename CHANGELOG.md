@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.4 — 2026-12-08
+
+- Shorten English sector names to Spark and FullOn.
+- Preserve Chinese names, ordering, memberships and enabled flags.
+
 ## 1.0.3 — 2026-12-08
 
 - Swap FullOn and Spark ecosystem positions: enabled sectors now appear as Mainstream, FullOn, Spark.
