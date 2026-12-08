@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.9 — 2026-12-08
+
+- Enable only Mainstream, FullOn and Spark sectors; disable all other sector entries.
+- Preserve sector definitions, ordering, token memberships and metadata.
+
 ## 1.0.8 — 2026-12-08
 
 - Add FullOn X account @fullonlabs as provided by the project owner.

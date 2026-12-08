@@ -1,6 +1,6 @@
 {
   "repository": "tychefi/truedex-tokenlist",
-  "releaseVersion": "1.0.8",
+  "releaseVersion": "1.0.9",
   "tokens": {
     "ADA": {
       "symbol": "ADA",

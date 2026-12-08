@@ -46,7 +46,7 @@
         "zh": "Bitcoin 生态"
       },
       "order": 35,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 3
     },
     {
@@ -56,7 +56,7 @@
         "zh": "Ethereum 生态"
       },
       "order": 40,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 4
     },
     {
@@ -66,7 +66,7 @@
         "zh": "TRON 生态"
       },
       "order": 50,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 5
     },
     {
@@ -76,7 +76,7 @@
         "zh": "BNB Chain 生态"
       },
       "order": 60,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 6
     },
     {
@@ -86,7 +86,7 @@
         "zh": "Solana 生态"
       },
       "order": 70,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 7
     },
     {
@@ -96,7 +96,7 @@
         "zh": "Base 生态"
       },
       "order": 80,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 8
     },
     {
@@ -106,7 +106,7 @@
         "zh": "Avalanche 生态"
       },
       "order": 90,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 9
     },
     {
@@ -116,7 +116,7 @@
         "zh": "NEAR 生态"
       },
       "order": 100,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 10
     },
     {
@@ -126,7 +126,7 @@
         "zh": "Optimism 生态"
       },
       "order": 110,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 11
     },
     {
@@ -136,7 +136,7 @@
         "zh": "Arbitrum 生态"
       },
       "order": 120,
-      "enabled": true,
+      "enabled": false,
       "source_group_id": 12
     }
   ],
