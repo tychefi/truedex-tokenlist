@@ -1,0 +1,182 @@
+{
+  "groups": [
+    {
+      "group_id": 1,
+      "group_label": "FullOn Network",
+      "ecosystem_id": "fullon",
+      "mainnet_network_ids": [
+        1,
+        1000
+      ],
+      "representatives": [
+        "FLON",
+        "SING",
+        "CISUM"
+      ]
+    },
+    {
+      "group_id": 2,
+      "group_label": "Bitcoin L2 Spark",
+      "ecosystem_id": "spark",
+      "mainnet_network_ids": [
+        100
+      ],
+      "representatives": [
+        "BTC"
+      ]
+    },
+    {
+      "group_id": 3,
+      "group_label": "Bitcoin",
+      "ecosystem_id": "bitcoin",
+      "mainnet_network_ids": [
+        200
+      ],
+      "representatives": [
+        "BTC"
+      ]
+    },
+    {
+      "group_id": 4,
+      "group_label": "Ethereum",
+      "ecosystem_id": "ethereum",
+      "mainnet_network_ids": [
+        300,
+        1002,
+        1003
+      ],
+      "representatives": [
+        "ETH",
+        "UNI",
+        "USDC"
+      ]
+    },
+    {
+      "group_id": 5,
+      "group_label": "Tron Network",
+      "ecosystem_id": "tron",
+      "mainnet_network_ids": [
+        301,
+        1010,
+        1011,
+        1012,
+        1013,
+        1014,
+        1015
+      ],
+      "representatives": [
+        "TRX",
+        "USDT"
+      ]
+    },
+    {
+      "group_id": 6,
+      "group_label": "BNB Chain",
+      "ecosystem_id": "bnb",
+      "mainnet_network_ids": [
+        302,
+        1004,
+        1005,
+        1006,
+        1007,
+        1008,
+        1009
+      ],
+      "representatives": [
+        "BNB",
+        "WBNB",
+        "MUSE"
+      ]
+    },
+    {
+      "group_id": 7,
+      "group_label": "Solana",
+      "ecosystem_id": "solana",
+      "mainnet_network_ids": [
+        303,
+        1016,
+        1017,
+        1018,
+        1019,
+        1020
+      ],
+      "representatives": [
+        "SOL",
+        "USDC",
+        "MUSE"
+      ]
+    },
+    {
+      "group_id": 8,
+      "group_label": "Base Chain",
+      "ecosystem_id": "base",
+      "mainnet_network_ids": [
+        304
+      ],
+      "representatives": [
+        "ETH",
+        "USDC"
+      ]
+    },
+    {
+      "group_id": 9,
+      "group_label": "Avalanche C-Chain",
+      "ecosystem_id": "avalanche",
+      "mainnet_network_ids": [
+        1034
+      ],
+      "representatives": [
+        "AVAX",
+        "USDC"
+      ]
+    },
+    {
+      "group_id": 10,
+      "group_label": "NEAR",
+      "ecosystem_id": "near",
+      "mainnet_network_ids": [
+        1036
+      ],
+      "representatives": [
+        "NEAR",
+        "USDC"
+      ]
+    },
+    {
+      "group_id": 11,
+      "group_label": "Optimism",
+      "ecosystem_id": "optimism",
+      "mainnet_network_ids": [
+        1031
+      ],
+      "representatives": [
+        "OP",
+        "ETH",
+        "USDC"
+      ]
+    },
+    {
+      "group_id": 12,
+      "group_label": "Arbitrum",
+      "ecosystem_id": "arbitrum",
+      "mainnet_network_ids": [
+        1032
+      ],
+      "representatives": [
+        "ARB",
+        "ETH",
+        "USDC"
+      ]
+    }
+  ],
+  "policy": "Representative assets are manually reviewed, not inferred native issuance or trading permission. BTC in Spark is a settlement asset. ETH in Base/Optimism/Arbitrum is gas. USDC is a multi-chain stablecoin, not a native governance token. Network IDs reference hufu.config::networks.id, not assettokens.chain_id.",
+  "sources": [
+    "https://docs.spark.money/start/overview",
+    "https://developers.circle.com/stablecoins/usdc-contract-addresses",
+    "https://help.coinbase.com/en/coinbase/other-topics/other/base",
+    "https://optimism.io/faq",
+    "https://docs.arbitrum.foundation/why-governance",
+    "https://near.org/"
+  ],
+  "retrieved_at": "2026-12-08T08:59:41.037809+00:00"
+}

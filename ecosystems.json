@@ -17,7 +17,8 @@
         "zh": "Spark 生态"
       },
       "order": 30,
-      "enabled": true
+      "enabled": true,
+      "source_group_id": 2
     },
     {
       "id": "amc",
@@ -35,7 +36,108 @@
         "zh": "FullOn 生态"
       },
       "order": 10,
-      "enabled": true
+      "enabled": true,
+      "source_group_id": 1
+    },
+    {
+      "id": "bitcoin",
+      "name": {
+        "en": "Bitcoin",
+        "zh": "Bitcoin 生态"
+      },
+      "order": 35,
+      "enabled": true,
+      "source_group_id": 3
+    },
+    {
+      "id": "ethereum",
+      "name": {
+        "en": "Ethereum",
+        "zh": "Ethereum 生态"
+      },
+      "order": 40,
+      "enabled": true,
+      "source_group_id": 4
+    },
+    {
+      "id": "tron",
+      "name": {
+        "en": "TRON",
+        "zh": "TRON 生态"
+      },
+      "order": 50,
+      "enabled": true,
+      "source_group_id": 5
+    },
+    {
+      "id": "bnb",
+      "name": {
+        "en": "BNB Chain",
+        "zh": "BNB Chain 生态"
+      },
+      "order": 60,
+      "enabled": true,
+      "source_group_id": 6
+    },
+    {
+      "id": "solana",
+      "name": {
+        "en": "Solana",
+        "zh": "Solana 生态"
+      },
+      "order": 70,
+      "enabled": true,
+      "source_group_id": 7
+    },
+    {
+      "id": "base",
+      "name": {
+        "en": "Base",
+        "zh": "Base 生态"
+      },
+      "order": 80,
+      "enabled": true,
+      "source_group_id": 8
+    },
+    {
+      "id": "avalanche",
+      "name": {
+        "en": "Avalanche",
+        "zh": "Avalanche 生态"
+      },
+      "order": 90,
+      "enabled": true,
+      "source_group_id": 9
+    },
+    {
+      "id": "near",
+      "name": {
+        "en": "NEAR",
+        "zh": "NEAR 生态"
+      },
+      "order": 100,
+      "enabled": true,
+      "source_group_id": 10
+    },
+    {
+      "id": "optimism",
+      "name": {
+        "en": "Optimism",
+        "zh": "Optimism 生态"
+      },
+      "order": 110,
+      "enabled": true,
+      "source_group_id": 11
+    },
+    {
+      "id": "arbitrum",
+      "name": {
+        "en": "Arbitrum",
+        "zh": "Arbitrum 生态"
+      },
+      "order": 120,
+      "enabled": true,
+      "source_group_id": 12
     }
   ],
   "tokens": {
@@ -55,25 +157,33 @@
     },
     "BTC": {
       "ecosystems": [
-        "mainstream"
+        "mainstream",
+        "spark",
+        "bitcoin"
       ],
       "tags": []
     },
     "ETH": {
       "ecosystems": [
-        "mainstream"
+        "mainstream",
+        "ethereum",
+        "base",
+        "optimism",
+        "arbitrum"
       ],
       "tags": []
     },
     "BNB": {
       "ecosystems": [
-        "mainstream"
+        "mainstream",
+        "bnb"
       ],
       "tags": []
     },
     "SOL": {
       "ecosystems": [
-        "mainstream"
+        "mainstream",
+        "solana"
       ],
       "tags": []
     },
@@ -109,19 +219,82 @@
     },
     "TRX": {
       "ecosystems": [
-        "mainstream"
+        "mainstream",
+        "tron"
       ],
       "tags": []
     },
     "AVAX": {
       "ecosystems": [
-        "mainstream"
+        "mainstream",
+        "avalanche"
       ],
       "tags": []
     },
     "FIL": {
       "ecosystems": [
         "mainstream"
+      ],
+      "tags": []
+    },
+    "CISUM": {
+      "ecosystems": [
+        "fullon"
+      ],
+      "tags": []
+    },
+    "UNI": {
+      "ecosystems": [
+        "ethereum"
+      ],
+      "tags": []
+    },
+    "USDC": {
+      "ecosystems": [
+        "ethereum",
+        "solana",
+        "base",
+        "avalanche",
+        "near",
+        "optimism",
+        "arbitrum"
+      ],
+      "tags": []
+    },
+    "USDT": {
+      "ecosystems": [
+        "tron"
+      ],
+      "tags": []
+    },
+    "WBNB": {
+      "ecosystems": [
+        "bnb"
+      ],
+      "tags": []
+    },
+    "MUSE": {
+      "ecosystems": [
+        "bnb",
+        "solana"
+      ],
+      "tags": []
+    },
+    "NEAR": {
+      "ecosystems": [
+        "near"
+      ],
+      "tags": []
+    },
+    "OP": {
+      "ecosystems": [
+        "optimism"
+      ],
+      "tags": []
+    },
+    "ARB": {
+      "ecosystems": [
+        "arbitrum"
       ],
       "tags": []
     }

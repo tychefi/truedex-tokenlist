@@ -1,18 +1,33 @@
 {
-      "symbol": "NEAR",
-    "name": "NEAR",
+  "symbol": "NEAR",
+  "name": "NEAR Protocol",
+  "blockchain": "NEAR",
+  "issue_date": "2020-10-14",
+  "whitepaper": "",
+  "contacts": {
+    "web": "https://near.org/",
+    "tw": "https://twitter.com/nearprotocol",
+    "tg": "https://t.me/cryptonear",
+    "mdao": ""
+  },
+  "description": "NEAR is the native asset of NEAR Protocol, a proof-of-stake blockchain for decentralized applications. It is used for transaction fees, storage and staking to help secure the network. Native NEAR has 24 decimal places and is not an ERC-20 token or an Armonia mapped asset.",
+  "legacy_metadata": {
     "precision": 14,
-    "total_supply": "1.18B",
-    "blockchain": "Near Protocol",
     "token_contract": "amax.mtoken",
-    "issue_date": "2020-10-14",
+    "total_supply": "1.18B",
     "issue_price": "0.038",
-    "whitepaper": "",
-    "contacts": {
-        "web": "https://near.org/",
-        "tw": "https://twitter.com/nearprotocol",
-        "tg": "https://t.me/cryptonear",
-        "mdao": ""
-    },
-    "description": "NEAR Protocol is a decentralized application platform designed to make apps similarly usable to those on today’s web. The network runs on a Proof-of-Stake (PoS) consensus mechanism called Nightshade, which aims to provide dynamic scalability and stabilizes fees."
+    "warning": "Historical Armonia profile; not native NEAR decimals, contract or current circulating supply."
+  },
+  "native_asset": {
+    "symbol": "NEAR",
+    "decimals": 24,
+    "contract_required": false
+  },
+  "editorial_source": {
+    "sources": [
+      "https://near.org/",
+      "https://github.com/near/nearcore/blob/master/docs/Economics/Economics.md"
+    ],
+    "reviewed_at": "2026-12-08T08:59:41.037809+00:00"
+  }
 }

@@ -1,18 +1,33 @@
 {
-    "symbol": "NEAR",
-    "name": "NEAR",
+  "symbol": "NEAR",
+  "name": "NEAR Protocol",
+  "blockchain": "NEAR",
+  "issue_date": "2020-10-14",
+  "whitepaper": "",
+  "contacts": {
+    "web": "https://near.org/",
+    "tw": "https://twitter.com/nearprotocol",
+    "tg": "https://t.me/cryptonear",
+    "mdao": ""
+  },
+  "description": "NEAR 是 NEAR Protocol 权益证明区块链的原生资产，用于交易费用、存储和质押以维护网络安全。原生 NEAR 的精度为 24 位，它不是 ERC-20 代币，也不是旧 Armonia 映射资产。",
+  "legacy_metadata": {
     "precision": 14,
-    "total_supply": "1.18B",
-    "blockchain": "Near Protocol",
     "token_contract": "amax.mtoken",
-    "issue_date": "2020-10-14",
+    "total_supply": "1.18B",
     "issue_price": "0.038",
-    "whitepaper": "",
-    "contacts": {
-        "web": "https://near.org/",
-        "tw": "https://twitter.com/nearprotocol",
-        "tg": "https://t.me/cryptonear",
-        "mdao": ""
-    },
-    "description": "NEAR协议是一个去中心化的应用程序平台，旨在使应用程序具有与当今网络上类似的可用性。该网络运行在名为Nightshade的权益证明（PoS）共识机制上，旨在提供动态可扩展性以及稳定手续费率。"
+    "warning": "Historical Armonia profile; not native NEAR decimals, contract or current circulating supply."
+  },
+  "native_asset": {
+    "symbol": "NEAR",
+    "decimals": 24,
+    "contract_required": false
+  },
+  "editorial_source": {
+    "sources": [
+      "https://near.org/",
+      "https://github.com/near/nearcore/blob/master/docs/Economics/Economics.md"
+    ],
+    "reviewed_at": "2026-12-08T08:59:41.037809+00:00"
+  }
 }

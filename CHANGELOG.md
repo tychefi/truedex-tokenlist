@@ -1,5 +1,13 @@
 # Changelog
 
+## 1.0.7 — 2026-12-08
+
+- Cover all 12 live HuFu network groups with explicitly reviewed representative assets and mainnet group provenance.
+- Add Bitcoin, Ethereum, TRON, BNB Chain, Solana, Base, Avalanche, NEAR, Optimism and Arbitrum sectors; preserve FullOn/Spark order and disabled AMC.
+- Add bilingual OP/ARB profiles and correct the distinction between native NEAR and its historical Armonia profile.
+- Include CISUM, MUSE, WBNB, NEAR, OP and ARB in runtime metadata; preserve existing current-market coverage.
+- Keep governance tokens, gas assets, settlement assets and multi-chain stablecoins distinct. No trading or on-chain configuration is changed.
+
 ## 1.0.6 — 2026-12-08
 
 - Expand SING Global and FullOn bilingual introductions with official websites and the FullOn whitepaper.

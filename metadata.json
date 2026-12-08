@@ -1,58 +1,150 @@
 {
   "repository": "tychefi/truedex-tokenlist",
-  "releaseVersion": "1.0.6",
+  "releaseVersion": "1.0.7",
   "tokens": {
-    "SING": {
-      "symbol": "SING",
+    "ADA": {
+      "symbol": "ADA",
       "available": true,
       "en": {
-        "symbol": "SING",
-        "name": "SING Global",
+        "symbol": "ADA",
+        "name": "Cardano",
         "precision": 8,
-        "blockchain": "FullOn",
-        "token_contract": "sing.token",
-        "description": "SING is the FRC-20 utility token of SING Global, a Web3 music ecosystem built on FullOn. It is designed for ecosystem payments, artist and fan incentives, and community governance. The ecosystem connects artists, music organizations, rights holders and fans through blockchain-based digital assets and music applications. SING is issued on FullOn by the sing.token contract with 8 decimal places.",
+        "blockchain": "Cardano",
+        "token_contract": "flon.mtoken",
+        "description": "ADA is the native currency of the Cardano blockchain. It can be transferred between users and delegated to stake pools to participate in network staking.",
         "contacts": {
-          "web": "https://singglobal.net/"
+          "web": "https://cardano.org/"
         }
       },
       "zh": {
-        "symbol": "SING",
-        "name": "SING Global",
+        "symbol": "ADA",
+        "name": "Cardano",
         "precision": 8,
-        "blockchain": "FullOn",
-        "token_contract": "sing.token",
-        "description": "SING 是 SING Global 基于 FullOn 构建的 Web3 音乐生态的 FRC-20 功能型代币，设计用途包括生态支付、艺人与粉丝激励及社区治理。该生态通过链上数字资产和音乐应用连接艺人、音乐机构、版权持有人与粉丝。SING 在 FullOn 主网由 sing.token 合约发行，精度为 8 位。",
+        "blockchain": "Cardano",
+        "token_contract": "flon.mtoken",
+        "description": "ADA 是 Cardano 区块链的原生货币，可在用户之间转移，也可委托给质押池参与网络质押。",
         "contacts": {
-          "web": "https://singglobal.net/"
+          "web": "https://cardano.org/"
         }
       }
     },
-    "FLON": {
-      "symbol": "FLON",
+    "ARB": {
+      "symbol": "ARB",
       "available": true,
       "en": {
-        "symbol": "FLON",
-        "name": "FullOn",
-        "precision": 8,
-        "blockchain": "FullOn",
-        "token_contract": "flon.token",
-        "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
-        "description": "FLON is the native utility token of the FullOn layer-1 blockchain. FullOn focuses on scalable, interoperable infrastructure for Web3 applications, including music, digital assets and decentralized finance. FLON is used to obtain network resources for transactions and smart-contract execution and can be locked for block-producer voting under the network governance rules. FLON is issued by the flon.token contract on FullOn mainnet with 8 decimal places.",
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "blockchain": "Arbitrum One",
+        "description": "ARB is the governance token of the Arbitrum ecosystem. Holders can delegate votes and participate in Arbitrum DAO decisions concerning the protocol and treasury. ARB is distinct from ETH used for gas on Arbitrum One.",
         "contacts": {
-          "web": "https://fullon.network/"
+          "web": "https://arbitrum.io/"
         }
       },
       "zh": {
-        "symbol": "FLON",
-        "name": "FullOn",
-        "precision": 8,
-        "blockchain": "FullOn",
-        "token_contract": "flon.token",
-        "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
-        "description": "FLON 是 FullOn Layer-1 公链的原生功能型代币。FullOn 面向音乐、数字资产、去中心化金融等 Web3 应用，提供注重可扩展性和互操作性的基础设施。FLON 用于获取交易与智能合约执行所需的网络资源，也可按网络治理规则锁定参与区块生产者投票。FLON 在 FullOn 主网由 flon.token 合约发行，精度为 8 位。",
+        "symbol": "ARB",
+        "name": "Arbitrum",
+        "blockchain": "Arbitrum One",
+        "description": "ARB 是 Arbitrum 生态的治理代币，持有者可委托投票并参与 Arbitrum DAO 对协议与金库的决策。ARB 与 Arbitrum One 用于支付 Gas 的 ETH 不同。",
         "contacts": {
-          "web": "https://fullon.network/"
+          "web": "https://arbitrum.io/"
+        }
+      }
+    },
+    "AVAX": {
+      "symbol": "AVAX",
+      "available": true,
+      "en": {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "precision": 8,
+        "blockchain": "Avalanche",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-09-22",
+        "whitepaper": "https://www.avalabs.org/whitepapers",
+        "description": "Avalanche is an open-source blockchain platform that provides highly scalable, fast, and secure solutions aimed at optimizing decentralized applications (dApps), enterprise blockchain solutions, and next-generation financial assets. It utilizes an innovative consensus mechanism called the Avalanche protocol, which enables transaction confirmations in a matter of seconds without sacrificing decentralization principles. Overall, Avalanche aims to serve as a bridge for global digital asset and decentralized application interaction, facilitating the creation and launch of new financial products and services.",
+        "contacts": {
+          "web": "https://avax.network",
+          "tw": "https://twitter.com/Avax",
+          "tg": "https://t.me/avalancheavax",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "precision": 8,
+        "blockchain": "Avalanche",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-09-22",
+        "whitepaper": "https://www.avalabs.org/whitepapers",
+        "description": "Avalanche 是一个开放源代码的区块链平台，提供了高度可扩展、快速且安全的解决方案，旨在优化去中心化应用 (dApps)、企业区块链解决方案和新一代金融资产。它采用了一种创新的共识机制，名为 Avalanche 协议，能够在几秒钟内完成交易确认，且不牺牲去中心化的原则。总的来说，Avalanche 的目标是成为一个能够促进全球数字资产和去中心化的应用交互的桥梁，创建和启动新的金融产品和服务。",
+        "contacts": {
+          "web": "https://avax.network",
+          "tw": "https://twitter.com/Avax",
+          "tg": "https://t.me/avalancheavax",
+          "mdao": ""
+        }
+      }
+    },
+    "BCH": {
+      "symbol": "BCH",
+      "available": true,
+      "en": {
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "precision": 8,
+        "blockchain": "Bitcoin Cash",
+        "token_contract": "flon.mtoken",
+        "description": "Bitcoin Cash is a peer-to-peer electronic cash network. BCH is its native cryptocurrency, designed for payments between users.",
+        "contacts": {
+          "web": "https://bitcoincash.org/"
+        }
+      },
+      "zh": {
+        "symbol": "BCH",
+        "name": "比特币现金",
+        "precision": 8,
+        "blockchain": "Bitcoin Cash",
+        "token_contract": "flon.mtoken",
+        "description": "比特币现金是点对点电子现金网络。BCH 是该网络的原生加密货币，用于用户之间的支付。",
+        "contacts": {
+          "web": "https://bitcoincash.org/"
+        }
+      }
+    },
+    "BNB": {
+      "symbol": "BNB",
+      "available": true,
+      "en": {
+        "symbol": "BNB",
+        "name": "BNB",
+        "precision": 8,
+        "blockchain": "BNB Smart Chain",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2017-07-26",
+        "whitepaper": "",
+        "description": "$BNB powers the Binance ecosystem and is the native asset of the Binance Chain. BNB is a cryptocurrency created in June 2017, launched during an ICO in July, and initially issued as an ERC-20 token. Designed to be used for a fee reduction on the Binance exchange, its scope was extended over the years.",
+        "contacts": {
+          "web": "https://binance.com",
+          "tw": "https://twitter.com/binance",
+          "tg": "https://t.me/BNBchaincommunity",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "BNB",
+        "name": "BNB",
+        "precision": 8,
+        "blockchain": "BNB Smart Chain",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2017-07-26",
+        "whitepaper": "",
+        "description": "$BNB 支持 Binance 生态系统，是 Binance 链的原生资产。BNB 是一种数字货币，创建于 2017 年 6 月，在 2017 年 7 月的 ICO 期间推出，最初作为 ERC-20 代币发行。它最初设计用于在 Binance 交易所减免费用，多年来使用范围不断扩大。",
+        "contacts": {
+          "web": "https://binance.com",
+          "tw": "https://twitter.com/binance",
+          "tg": "https://t.me/BNBchaincommunity",
+          "mdao": ""
         }
       }
     },
@@ -88,6 +180,64 @@
           "web": "https://bitcoin.org/",
           "tw": "https://twitter.com/Bitcoin",
           "tg": "",
+          "mdao": ""
+        }
+      }
+    },
+    "CISUM": {
+      "symbol": "CISUM",
+      "available": true,
+      "en": {
+        "symbol": "CISUM",
+        "name": "CISUM",
+        "precision": 4,
+        "blockchain": "FullOn",
+        "token_contract": "cisum.token",
+        "description": "CISUM is a mainnet asset configured in HuFu on flon, with contract cisum.token and 4 decimals.",
+        "contacts": {}
+      },
+      "zh": {
+        "symbol": "CISUM",
+        "name": "CISUM",
+        "precision": 4,
+        "blockchain": "FullOn",
+        "token_contract": "cisum.token",
+        "description": "flon 主网资产 CISUM。HuFu 配置中的合约为 cisum.token，精度为 4 位。",
+        "contacts": {}
+      }
+    },
+    "DOT": {
+      "symbol": "DOT",
+      "available": true,
+      "en": {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "precision": 8,
+        "blockchain": "polkadot",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-8-22",
+        "whitepaper": "",
+        "description": "Often referred to as the Blockchain of Blockchains, Polkadot is a next-gen Layer-0 meta protocol and an open-source blockchain launched in May 2020 to realize the broader vision of a secure, resilient, and fair Web3. DOT is the native coin and governance token.",
+        "contacts": {
+          "web": "https://polkadot.network/",
+          "tw": "https://twitter.com/Polkadot",
+          "tg": "https://t.me/PolkadotOfficial",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "precision": 8,
+        "blockchain": "polkadot",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-8-22",
+        "whitepaper": "",
+        "description": "Polkadot 通常被称为“区块链中的区块链”，是 2020 年 5 月推出的下一代 Layer-0 协议和开源区块链，以实现安全、有弹性和公平的 Web3 这一更广阔的愿景。DOT 是其原生代币和治理代币。",
+        "contacts": {
+          "web": "https://polkadot.network/",
+          "tw": "https://twitter.com/Polkadot",
+          "tg": "https://t.me/PolkadotOfficial",
           "mdao": ""
         }
       }
@@ -128,40 +278,90 @@
         }
       }
     },
-    "BNB": {
-      "symbol": "BNB",
+    "FIL": {
+      "symbol": "FIL",
       "available": true,
       "en": {
-        "symbol": "BNB",
-        "name": "BNB",
+        "symbol": "FIL",
+        "name": "Filecoin",
         "precision": 8,
-        "blockchain": "BNB Smart Chain",
+        "blockchain": "Filecoin",
         "token_contract": "flon.mtoken",
-        "issue_date": "2017-07-26",
-        "whitepaper": "",
-        "description": "$BNB powers the Binance ecosystem and is the native asset of the Binance Chain. BNB is a cryptocurrency created in June 2017, launched during an ICO in July, and initially issued as an ERC-20 token. Designed to be used for a fee reduction on the Binance exchange, its scope was extended over the years.",
+        "issue_date": "2020-10-15",
+        "whitepaper": "https://filecoin.io/filecoin.pdf",
+        "description": "Filecoin is a distributed storage network that transforms file storage into an algorithmic marketplace, making storage and retrieval of files more open and optimized. Storage providers sell their unused disk space on the network and earn Filecoin tokens as rewards, while clients can use Filecoin tokens to purchase storage space or retrieve files from the network. Overall, Filecoin aims to establish a decentralized, efficient, and robust network to foster a more equitable market for data storage and retrieval.",
         "contacts": {
-          "web": "https://binance.com",
-          "tw": "https://twitter.com/binance",
-          "tg": "https://t.me/BNBchaincommunity",
+          "web": "https://linktr.ee/filecoinio",
+          "tw": "https://twitter.com/Filecoin",
+          "tg": "https://t.me/Filecoin",
           "mdao": ""
         }
       },
       "zh": {
-        "symbol": "BNB",
-        "name": "BNB",
+        "symbol": "FIL",
+        "name": "Filecoin",
         "precision": 8,
-        "blockchain": "BNB Smart Chain",
+        "blockchain": "Filecoin",
         "token_contract": "flon.mtoken",
-        "issue_date": "2017-07-26",
-        "whitepaper": "",
-        "description": "$BNB 支持 Binance 生态系统，是 Binance 链的原生资产。BNB 是一种数字货币，创建于 2017 年 6 月，在 2017 年 7 月的 ICO 期间推出，最初作为 ERC-20 代币发行。它最初设计用于在 Binance 交易所减免费用，多年来使用范围不断扩大。",
+        "issue_date": "2020-10-15",
+        "whitepaper": "https://filecoin.io/filecoin.pdf",
+        "description": "Filecoin 是一种分布式存储网络，它将文件存储转变为了一个算法市场，使存储和检索文件变得更加开放和优化。存储提供者在网络上出售未使用的磁盘空间，获得 Filecoin 代币作为回报，而客户可以使用 Filecoin 代币购买存储空间或从网络中检索文件。总的来说，Filecoin 的目标是建立一个去中心化的、高效的和强大的网络，以促进更公平的数据存储和检索市场。",
         "contacts": {
-          "web": "https://binance.com",
-          "tw": "https://twitter.com/binance",
-          "tg": "https://t.me/BNBchaincommunity",
+          "web": "https://linktr.ee/filecoinio",
+          "tw": "https://twitter.com/Filecoin",
+          "tg": "https://t.me/Filecoin",
           "mdao": ""
         }
+      }
+    },
+    "FLON": {
+      "symbol": "FLON",
+      "available": true,
+      "en": {
+        "symbol": "FLON",
+        "name": "FullOn",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "flon.token",
+        "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
+        "description": "FLON is the native utility token of the FullOn layer-1 blockchain. FullOn focuses on scalable, interoperable infrastructure for Web3 applications, including music, digital assets and decentralized finance. FLON is used to obtain network resources for transactions and smart-contract execution and can be locked for block-producer voting under the network governance rules. FLON is issued by the flon.token contract on FullOn mainnet with 8 decimal places.",
+        "contacts": {
+          "web": "https://fullon.network/"
+        }
+      },
+      "zh": {
+        "symbol": "FLON",
+        "name": "FullOn",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "flon.token",
+        "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
+        "description": "FLON 是 FullOn Layer-1 公链的原生功能型代币。FullOn 面向音乐、数字资产、去中心化金融等 Web3 应用，提供注重可扩展性和互操作性的基础设施。FLON 用于获取交易与智能合约执行所需的网络资源，也可按网络治理规则锁定参与区块生产者投票。FLON 在 FullOn 主网由 flon.token 合约发行，精度为 8 位。",
+        "contacts": {
+          "web": "https://fullon.network/"
+        }
+      }
+    },
+    "FTT": {
+      "symbol": "FTT",
+      "available": true,
+      "en": {
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "description": "FTT is the exchange token originally issued by FTX. This entry identifies the historical asset and does not imply that former FTX exchange benefits or services remain available.",
+        "contacts": {}
+      },
+      "zh": {
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "description": "FTT 是 FTX 曾发行的交易所代币。本条目用于识别这一历史资产，不代表原 FTX 交易所权益或服务仍然可用。",
+        "contacts": {}
       }
     },
     "LTC": {
@@ -190,117 +390,105 @@
         }
       }
     },
-    "BCH": {
-      "symbol": "BCH",
+    "MUSE": {
+      "symbol": "MUSE",
       "available": true,
       "en": {
-        "symbol": "BCH",
-        "name": "Bitcoin Cash",
+        "symbol": "MUSE",
+        "name": "StarNest",
         "precision": 8,
-        "blockchain": "Bitcoin Cash",
-        "token_contract": "flon.mtoken",
-        "description": "Bitcoin Cash is a peer-to-peer electronic cash network. BCH is its native cryptocurrency, designed for payments between users.",
-        "contacts": {
-          "web": "https://bitcoincash.org/"
-        }
+        "blockchain": "binance-smart-chain",
+        "token_contract": "0x27080837E161D552Eb71b8bEDAfD61F30f63A398",
+        "description": "MUSE is a mainnet asset configured in HuFu on binance-smart-chain, with contract 0x27080837E161D552Eb71b8bEDAfD61F30f63A398 and 8 decimals.",
+        "contacts": {}
       },
       "zh": {
-        "symbol": "BCH",
-        "name": "比特币现金",
+        "symbol": "MUSE",
+        "name": "StarNest",
         "precision": 8,
-        "blockchain": "Bitcoin Cash",
-        "token_contract": "flon.mtoken",
-        "description": "比特币现金是点对点电子现金网络。BCH 是该网络的原生加密货币，用于用户之间的支付。",
-        "contacts": {
-          "web": "https://bitcoincash.org/"
-        }
+        "blockchain": "binance-smart-chain",
+        "token_contract": "0x27080837E161D552Eb71b8bEDAfD61F30f63A398",
+        "description": "binance-smart-chain 主网资产 MUSE。HuFu 配置中的合约为 0x27080837E161D552Eb71b8bEDAfD61F30f63A398，精度为 8 位。",
+        "contacts": {}
       }
     },
-    "XRP": {
-      "symbol": "XRP",
+    "NEAR": {
+      "symbol": "NEAR",
       "available": true,
       "en": {
-        "symbol": "XRP",
-        "name": "XRP",
-        "precision": 8,
-        "blockchain": "XRP Ledger",
-        "token_contract": "flon.mtoken",
-        "description": "XRP is the native digital asset of the XRP Ledger, an open-source blockchain. It is used for ledger transaction costs and can be transferred directly between accounts.",
-        "contacts": {
-          "web": "https://xrpl.org/"
-        }
-      },
-      "zh": {
-        "symbol": "XRP",
-        "name": "XRP",
-        "precision": 8,
-        "blockchain": "XRP Ledger",
-        "token_contract": "flon.mtoken",
-        "description": "XRP 是开源区块链 XRP Ledger 的原生数字资产，可用于支付账本交易费用，也可在账户之间直接转移。",
-        "contacts": {
-          "web": "https://xrpl.org/"
-        }
-      }
-    },
-    "ADA": {
-      "symbol": "ADA",
-      "available": true,
-      "en": {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "precision": 8,
-        "blockchain": "Cardano",
-        "token_contract": "flon.mtoken",
-        "description": "ADA is the native currency of the Cardano blockchain. It can be transferred between users and delegated to stake pools to participate in network staking.",
-        "contacts": {
-          "web": "https://cardano.org/"
-        }
-      },
-      "zh": {
-        "symbol": "ADA",
-        "name": "Cardano",
-        "precision": 8,
-        "blockchain": "Cardano",
-        "token_contract": "flon.mtoken",
-        "description": "ADA 是 Cardano 区块链的原生货币，可在用户之间转移，也可委托给质押池参与网络质押。",
-        "contacts": {
-          "web": "https://cardano.org/"
-        }
-      }
-    },
-    "DOT": {
-      "symbol": "DOT",
-      "available": true,
-      "en": {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "precision": 8,
-        "blockchain": "polkadot",
-        "token_contract": "flon.mtoken",
-        "issue_date": "2020-8-22",
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "blockchain": "NEAR",
+        "issue_date": "2020-10-14",
         "whitepaper": "",
-        "description": "Often referred to as the Blockchain of Blockchains, Polkadot is a next-gen Layer-0 meta protocol and an open-source blockchain launched in May 2020 to realize the broader vision of a secure, resilient, and fair Web3. DOT is the native coin and governance token.",
+        "description": "NEAR is the native asset of NEAR Protocol, a proof-of-stake blockchain for decentralized applications. It is used for transaction fees, storage and staking to help secure the network. Native NEAR has 24 decimal places and is not an ERC-20 token or an Armonia mapped asset.",
         "contacts": {
-          "web": "https://polkadot.network/",
-          "tw": "https://twitter.com/Polkadot",
-          "tg": "https://t.me/PolkadotOfficial",
+          "web": "https://near.org/",
+          "tw": "https://twitter.com/nearprotocol",
+          "tg": "https://t.me/cryptonear",
           "mdao": ""
         }
       },
       "zh": {
-        "symbol": "DOT",
-        "name": "Polkadot",
-        "precision": 8,
-        "blockchain": "polkadot",
-        "token_contract": "flon.mtoken",
-        "issue_date": "2020-8-22",
+        "symbol": "NEAR",
+        "name": "NEAR Protocol",
+        "blockchain": "NEAR",
+        "issue_date": "2020-10-14",
         "whitepaper": "",
-        "description": "Polkadot 通常被称为“区块链中的区块链”，是 2020 年 5 月推出的下一代 Layer-0 协议和开源区块链，以实现安全、有弹性和公平的 Web3 这一更广阔的愿景。DOT 是其原生代币和治理代币。",
+        "description": "NEAR 是 NEAR Protocol 权益证明区块链的原生资产，用于交易费用、存储和质押以维护网络安全。原生 NEAR 的精度为 24 位，它不是 ERC-20 代币，也不是旧 Armonia 映射资产。",
         "contacts": {
-          "web": "https://polkadot.network/",
-          "tw": "https://twitter.com/Polkadot",
-          "tg": "https://t.me/PolkadotOfficial",
+          "web": "https://near.org/",
+          "tw": "https://twitter.com/nearprotocol",
+          "tg": "https://t.me/cryptonear",
           "mdao": ""
+        }
+      }
+    },
+    "OP": {
+      "symbol": "OP",
+      "available": true,
+      "en": {
+        "symbol": "OP",
+        "name": "Optimism",
+        "blockchain": "Optimism",
+        "description": "OP is the governance token of the Optimism Collective. Holders can delegate voting power and participate in Token House governance. OP represents governance participation; it is distinct from ETH used for gas on OP Mainnet.",
+        "contacts": {
+          "web": "https://optimism.io/"
+        }
+      },
+      "zh": {
+        "symbol": "OP",
+        "name": "Optimism",
+        "blockchain": "Optimism",
+        "description": "OP 是 Optimism Collective 的治理代币，持有者可委托投票权并参与 Token House 治理。OP 用于治理参与，与 OP Mainnet 用于支付 Gas 的 ETH 不同。",
+        "contacts": {
+          "web": "https://optimism.io/"
+        }
+      }
+    },
+    "SING": {
+      "symbol": "SING",
+      "available": true,
+      "en": {
+        "symbol": "SING",
+        "name": "SING Global",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "sing.token",
+        "description": "SING is the FRC-20 utility token of SING Global, a Web3 music ecosystem built on FullOn. It is designed for ecosystem payments, artist and fan incentives, and community governance. The ecosystem connects artists, music organizations, rights holders and fans through blockchain-based digital assets and music applications. SING is issued on FullOn by the sing.token contract with 8 decimal places.",
+        "contacts": {
+          "web": "https://singglobal.net/"
+        }
+      },
+      "zh": {
+        "symbol": "SING",
+        "name": "SING Global",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "sing.token",
+        "description": "SING 是 SING Global 基于 FullOn 构建的 Web3 音乐生态的 FRC-20 功能型代币，设计用途包括生态支付、艺人与粉丝激励及社区治理。该生态通过链上数字资产和音乐应用连接艺人、音乐机构、版权持有人与粉丝。SING 在 FullOn 主网由 sing.token 合约发行，精度为 8 位。",
+        "contacts": {
+          "web": "https://singglobal.net/"
         }
       }
     },
@@ -366,42 +554,6 @@
         }
       }
     },
-    "AVAX": {
-      "symbol": "AVAX",
-      "available": true,
-      "en": {
-        "symbol": "AVAX",
-        "name": "Avalanche",
-        "precision": 8,
-        "blockchain": "Avalanche",
-        "token_contract": "flon.mtoken",
-        "issue_date": "2020-09-22",
-        "whitepaper": "https://www.avalabs.org/whitepapers",
-        "description": "Avalanche is an open-source blockchain platform that provides highly scalable, fast, and secure solutions aimed at optimizing decentralized applications (dApps), enterprise blockchain solutions, and next-generation financial assets. It utilizes an innovative consensus mechanism called the Avalanche protocol, which enables transaction confirmations in a matter of seconds without sacrificing decentralization principles. Overall, Avalanche aims to serve as a bridge for global digital asset and decentralized application interaction, facilitating the creation and launch of new financial products and services.",
-        "contacts": {
-          "web": "https://avax.network",
-          "tw": "https://twitter.com/Avax",
-          "tg": "https://t.me/avalancheavax",
-          "mdao": ""
-        }
-      },
-      "zh": {
-        "symbol": "AVAX",
-        "name": "Avalanche",
-        "precision": 8,
-        "blockchain": "Avalanche",
-        "token_contract": "flon.mtoken",
-        "issue_date": "2020-09-22",
-        "whitepaper": "https://www.avalabs.org/whitepapers",
-        "description": "Avalanche 是一个开放源代码的区块链平台，提供了高度可扩展、快速且安全的解决方案，旨在优化去中心化应用 (dApps)、企业区块链解决方案和新一代金融资产。它采用了一种创新的共识机制，名为 Avalanche 协议，能够在几秒钟内完成交易确认，且不牺牲去中心化的原则。总的来说，Avalanche 的目标是成为一个能够促进全球数字资产和去中心化的应用交互的桥梁，创建和启动新的金融产品和服务。",
-        "contacts": {
-          "web": "https://avax.network",
-          "tw": "https://twitter.com/Avax",
-          "tg": "https://t.me/avalancheavax",
-          "mdao": ""
-        }
-      }
-    },
     "UNI": {
       "symbol": "UNI",
       "available": true,
@@ -428,61 +580,25 @@
         }
       }
     },
-    "FIL": {
-      "symbol": "FIL",
+    "USDC": {
+      "symbol": "USDC",
       "available": true,
       "en": {
-        "symbol": "FIL",
-        "name": "Filecoin",
-        "precision": 8,
-        "blockchain": "Filecoin",
+        "symbol": "USDC",
+        "name": "USDC",
+        "precision": 6,
+        "blockchain": "FullOn",
         "token_contract": "flon.mtoken",
-        "issue_date": "2020-10-15",
-        "whitepaper": "https://filecoin.io/filecoin.pdf",
-        "description": "Filecoin is a distributed storage network that transforms file storage into an algorithmic marketplace, making storage and retrieval of files more open and optimized. Storage providers sell their unused disk space on the network and earn Filecoin tokens as rewards, while clients can use Filecoin tokens to purchase storage space or retrieve files from the network. Overall, Filecoin aims to establish a decentralized, efficient, and robust network to foster a more equitable market for data storage and retrieval.",
-        "contacts": {
-          "web": "https://linktr.ee/filecoinio",
-          "tw": "https://twitter.com/Filecoin",
-          "tg": "https://t.me/Filecoin",
-          "mdao": ""
-        }
-      },
-      "zh": {
-        "symbol": "FIL",
-        "name": "Filecoin",
-        "precision": 8,
-        "blockchain": "Filecoin",
-        "token_contract": "flon.mtoken",
-        "issue_date": "2020-10-15",
-        "whitepaper": "https://filecoin.io/filecoin.pdf",
-        "description": "Filecoin 是一种分布式存储网络，它将文件存储转变为了一个算法市场，使存储和检索文件变得更加开放和优化。存储提供者在网络上出售未使用的磁盘空间，获得 Filecoin 代币作为回报，而客户可以使用 Filecoin 代币购买存储空间或从网络中检索文件。总的来说，Filecoin 的目标是建立一个去中心化的、高效的和强大的网络，以促进更公平的数据存储和检索市场。",
-        "contacts": {
-          "web": "https://linktr.ee/filecoinio",
-          "tw": "https://twitter.com/Filecoin",
-          "tg": "https://t.me/Filecoin",
-          "mdao": ""
-        }
-      }
-    },
-    "FTT": {
-      "symbol": "FTT",
-      "available": true,
-      "en": {
-        "symbol": "FTT",
-        "name": "FTX Token",
-        "precision": 8,
-        "blockchain": "Ethereum",
-        "token_contract": "flon.mtoken",
-        "description": "FTT is the exchange token originally issued by FTX. This entry identifies the historical asset and does not imply that former FTX exchange benefits or services remain available.",
+        "description": "USDC is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
         "contacts": {}
       },
       "zh": {
-        "symbol": "FTT",
-        "name": "FTX Token",
-        "precision": 8,
-        "blockchain": "Ethereum",
+        "symbol": "USDC",
+        "name": "USDC",
+        "precision": 6,
+        "blockchain": "FullOn",
         "token_contract": "flon.mtoken",
-        "description": "FTT 是 FTX 曾发行的交易所代币。本条目用于识别这一历史资产，不代表原 FTX 交易所权益或服务仍然可用。",
+        "description": "flon 主网资产 USDC。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
         "contacts": {}
       }
     },
@@ -506,6 +622,54 @@
         "token_contract": "flon.mtoken",
         "description": "flon 主网资产 USDT。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
         "contacts": {}
+      }
+    },
+    "WBNB": {
+      "symbol": "WBNB",
+      "available": true,
+      "en": {
+        "symbol": "WBNB",
+        "name": "Wrapped BNB (WBNB)",
+        "precision": 18,
+        "blockchain": "binance-smart-chain",
+        "token_contract": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+        "description": "As the native coin of Binance Chain, BNB has multiple use cases: fueling transactions on the Chain, paying for transaction fees on Binance Exchange, making in-store payments, and many more.",
+        "contacts": {}
+      },
+      "zh": {
+        "symbol": "WBNB",
+        "name": "Wrapped BNB (WBNB)",
+        "precision": 18,
+        "blockchain": "binance-smart-chain",
+        "token_contract": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
+        "description": "binance-smart-chain 主网资产 WBNB。HuFu 配置中的合约为 0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c，精度为 18 位。",
+        "contacts": {}
+      }
+    },
+    "XRP": {
+      "symbol": "XRP",
+      "available": true,
+      "en": {
+        "symbol": "XRP",
+        "name": "XRP",
+        "precision": 8,
+        "blockchain": "XRP Ledger",
+        "token_contract": "flon.mtoken",
+        "description": "XRP is the native digital asset of the XRP Ledger, an open-source blockchain. It is used for ledger transaction costs and can be transferred directly between accounts.",
+        "contacts": {
+          "web": "https://xrpl.org/"
+        }
+      },
+      "zh": {
+        "symbol": "XRP",
+        "name": "XRP",
+        "precision": 8,
+        "blockchain": "XRP Ledger",
+        "token_contract": "flon.mtoken",
+        "description": "XRP 是开源区块链 XRP Ledger 的原生数字资产，可用于支付账本交易费用，也可在账户之间直接转移。",
+        "contacts": {
+          "web": "https://xrpl.org/"
+        }
       }
     }
   }

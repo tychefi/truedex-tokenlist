@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "groups": 12,
+  "profiles": 24,
+  "frontend_ecosystem_schema": true,
+  "frontend_metadata_schema": true,
+  "all_representatives_bilingual": true,
+  "all_groups_have_enabled_mainnets": true,
+  "preferred_order_preserved": true,
+  "amc_disabled": true
+}
