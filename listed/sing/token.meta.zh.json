@@ -1,11 +1,13 @@
 {
     "symbol": "SING",
-    "name": "SING",
+    "name": "SING Global",
     "precision": 8,
     "blockchain": "FullOn",
     "token_contract": "sing.token",
-    "contacts": {},
-    "description": "flon 主网资产 SING。HuFu 配置中的合约为 sing.token，精度为 8 位。",
+    "contacts": {
+        "web": "https://singglobal.net/"
+    },
+    "description": "SING 是 SING Global 基于 FullOn 构建的 Web3 音乐生态的 FRC-20 功能型代币，设计用途包括生态支付、艺人与粉丝激励及社区治理。该生态通过链上数字资产和音乐应用连接艺人、音乐机构、版权持有人与粉丝。SING 在 FullOn 主网由 sing.token 合约发行，精度为 8 位。",
     "icon_uri": "https://cdn.hufu.io/images/app/c9ad1e62d624f9824bab5261d275cea3.png",
     "asset_representations": [
         {
@@ -46,5 +48,11 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    },
+    "editorial_source": {
+        "sources": [
+            "https://singglobal.net/"
+        ],
+        "reviewed_at": "2026-12-08T07:26:42.793521+00:00"
     }
 }

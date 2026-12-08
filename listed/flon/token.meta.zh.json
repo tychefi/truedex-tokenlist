@@ -1,11 +1,13 @@
 {
     "symbol": "FLON",
-    "name": "FLON",
+    "name": "FullOn",
     "precision": 8,
     "blockchain": "FullOn",
     "token_contract": "flon.token",
-    "contacts": {},
-    "description": "flon 主网资产 FLON。HuFu 配置中的合约为 flon.token，精度为 8 位。",
+    "contacts": {
+        "web": "https://fullon.network/"
+    },
+    "description": "FLON 是 FullOn Layer-1 公链的原生功能型代币。FullOn 面向音乐、数字资产、去中心化金融等 Web3 应用，提供注重可扩展性和互操作性的基础设施。FLON 用于获取交易与智能合约执行所需的网络资源，也可按网络治理规则锁定参与区块生产者投票。FLON 在 FullOn 主网由 flon.token 合约发行，精度为 8 位。",
     "icon_uri": "https://cdn.hufu.io/images/app/c68ebab7a1e74618506a0a1fabe54186.png",
     "asset_representations": [
         {
@@ -46,5 +48,13 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    },
+    "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
+    "editorial_source": {
+        "sources": [
+            "https://fullon.network/",
+            "https://hub.flon.network/fullon.whitepaper.pdf"
+        ],
+        "reviewed_at": "2026-12-08T07:26:42.793521+00:00"
     }
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.6 — 2026-12-08
+
+- Expand SING Global and FullOn bilingual introductions with official websites and the FullOn whitepaper.
+- Publish a release-versioned metadata aggregate for asynchronous runtime loading and persistent client caching.
+
 ## 1.0.5 — 2026-12-08
 
 - Add English and Chinese profiles for LTC, BCH, XRP, ADA, TRX, UNI and FTT using primary-source descriptions.

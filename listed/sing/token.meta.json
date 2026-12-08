@@ -1,11 +1,13 @@
 {
     "symbol": "SING",
-    "name": "SING",
+    "name": "SING Global",
     "precision": 8,
     "blockchain": "FullOn",
     "token_contract": "sing.token",
-    "contacts": {},
-    "description": "SING is a mainnet asset configured in HuFu on flon, with contract sing.token and 8 decimals.",
+    "contacts": {
+        "web": "https://singglobal.net/"
+    },
+    "description": "SING is the FRC-20 utility token of SING Global, a Web3 music ecosystem built on FullOn. It is designed for ecosystem payments, artist and fan incentives, and community governance. The ecosystem connects artists, music organizations, rights holders and fans through blockchain-based digital assets and music applications. SING is issued on FullOn by the sing.token contract with 8 decimal places.",
     "icon_uri": "https://cdn.hufu.io/images/app/c9ad1e62d624f9824bab5261d275cea3.png",
     "asset_representations": [
         {
@@ -46,5 +48,11 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    },
+    "editorial_source": {
+        "sources": [
+            "https://singglobal.net/"
+        ],
+        "reviewed_at": "2026-12-08T07:26:42.793521+00:00"
     }
 }

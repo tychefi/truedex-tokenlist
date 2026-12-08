@@ -1,7 +1,7 @@
 # TrueDEX Token Listing
 Token Listing on TrueDEX
 
-Current version: **1.0.5**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
+Current version: **1.0.6**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem configuration](ECOSYSTEMS.md).
 
 在`TrueDEX`上币
 
@@ -48,3 +48,7 @@ Current version: **1.0.5**. See [CHANGELOG.md](CHANGELOG.md) and [ecosystem conf
 ## Metadata registry and market capitalization
 
 See [MARKET_DATA.md](MARKET_DATA.md) for the HuFu mainnet registry synchronization, cross-chain asset identities, supply caveats, and the proposed backend market-cap feed.
+
+## Runtime metadata
+
+`metadata.json` is the versioned aggregate of current-market bilingual profiles. Regenerate it with `python3 scripts/build-metadata.py` after changing profiles and VERSION. Publish it together with VERSION and the matching `v<VERSION>` tag. Clients show validated local cache first and refresh asynchronously from the tagged aggregate after checking VERSION.

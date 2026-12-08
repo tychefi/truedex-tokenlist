@@ -1,0 +1,512 @@
+{
+  "repository": "tychefi/truedex-tokenlist",
+  "releaseVersion": "1.0.6",
+  "tokens": {
+    "SING": {
+      "symbol": "SING",
+      "available": true,
+      "en": {
+        "symbol": "SING",
+        "name": "SING Global",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "sing.token",
+        "description": "SING is the FRC-20 utility token of SING Global, a Web3 music ecosystem built on FullOn. It is designed for ecosystem payments, artist and fan incentives, and community governance. The ecosystem connects artists, music organizations, rights holders and fans through blockchain-based digital assets and music applications. SING is issued on FullOn by the sing.token contract with 8 decimal places.",
+        "contacts": {
+          "web": "https://singglobal.net/"
+        }
+      },
+      "zh": {
+        "symbol": "SING",
+        "name": "SING Global",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "sing.token",
+        "description": "SING 是 SING Global 基于 FullOn 构建的 Web3 音乐生态的 FRC-20 功能型代币，设计用途包括生态支付、艺人与粉丝激励及社区治理。该生态通过链上数字资产和音乐应用连接艺人、音乐机构、版权持有人与粉丝。SING 在 FullOn 主网由 sing.token 合约发行，精度为 8 位。",
+        "contacts": {
+          "web": "https://singglobal.net/"
+        }
+      }
+    },
+    "FLON": {
+      "symbol": "FLON",
+      "available": true,
+      "en": {
+        "symbol": "FLON",
+        "name": "FullOn",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "flon.token",
+        "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
+        "description": "FLON is the native utility token of the FullOn layer-1 blockchain. FullOn focuses on scalable, interoperable infrastructure for Web3 applications, including music, digital assets and decentralized finance. FLON is used to obtain network resources for transactions and smart-contract execution and can be locked for block-producer voting under the network governance rules. FLON is issued by the flon.token contract on FullOn mainnet with 8 decimal places.",
+        "contacts": {
+          "web": "https://fullon.network/"
+        }
+      },
+      "zh": {
+        "symbol": "FLON",
+        "name": "FullOn",
+        "precision": 8,
+        "blockchain": "FullOn",
+        "token_contract": "flon.token",
+        "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
+        "description": "FLON 是 FullOn Layer-1 公链的原生功能型代币。FullOn 面向音乐、数字资产、去中心化金融等 Web3 应用，提供注重可扩展性和互操作性的基础设施。FLON 用于获取交易与智能合约执行所需的网络资源，也可按网络治理规则锁定参与区块生产者投票。FLON 在 FullOn 主网由 flon.token 合约发行，精度为 8 位。",
+        "contacts": {
+          "web": "https://fullon.network/"
+        }
+      }
+    },
+    "BTC": {
+      "symbol": "BTC",
+      "available": true,
+      "en": {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "precision": 8,
+        "blockchain": "Bitcoin",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2008-10-31",
+        "whitepaper": "https://bitcoin.org/bitcoin.pdf",
+        "description": "Bitcoin is a cryptocurrency and a payment system that was first proposed in 2008 by an anonymous person or group of people under the name Satoshi Nakamoto. Bitcoin is decentralized and not subject to government or central authority control. The first bitcoins were created in 2009. Nakamoto is estimated to have mined about one million bitcoins before disappearing in 2010 when he handed the network alert key and control of the code repository over to Gavin Andresen, who later became the lead developer at the Bitcoin Foundation, the nonprofit organization in charge of developing and promoting the Bitcoin network.",
+        "contacts": {
+          "web": "https://bitcoin.org/",
+          "tw": "https://twitter.com/Bitcoin",
+          "tg": "",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "BTC",
+        "name": "Bitcoin",
+        "precision": 8,
+        "blockchain": "Bitcoin",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2008-10-31",
+        "whitepaper": "https://bitcoin.org/files/bitcoin-paper/bitcoin_zh_cn.pdf",
+        "description": "比特币是一种数字货币，也是一种支付系统，由一个化名中本聪 (Satoshi Nakamoto) 的匿名人士或团体于 2008 年首次提出。比特币是去中心化的，这意味着它不受政府或金融机构的控制。交易通过节点网络进行验证，并记录在名为区块链的公共分布式账本中。比特币可以与接受比特币的供应商交换商品和服务。它的设计目的是提供一种比信用卡或银行转账等传统方式更快、更便宜、更安全的交换手段。第一批比特币诞生于 2009 年。据估计，在 2010 年消失之前，中本聪已经挖掘了大约 100 万枚比特币，当时他把网络警告密钥和代码库的控制权交给了加文·安德森 (Gavin Andresen)，后者后来成为了比特币基金会 (Bitcoin Foundation) 的首席开发者，成为一家负责开发和推广比特币网络的非营利组织。",
+        "contacts": {
+          "web": "https://bitcoin.org/",
+          "tw": "https://twitter.com/Bitcoin",
+          "tg": "",
+          "mdao": ""
+        }
+      }
+    },
+    "ETH": {
+      "symbol": "ETH",
+      "available": true,
+      "en": {
+        "symbol": "ETH",
+        "name": "Ethereum",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2014-07-24",
+        "whitepaper": "https://ethereum.org/en/whitepaper/",
+        "description": "Ethereum (ETH) is a decentralized blockchain network. Its native coin, Ether (ETH), serves as a digital payment method and a software platform for creating and deploying decentralized applications (DApps) and smart contracts. As the second-largest cryptocurrency by market capitalization, Ethereum has transformed the industry by introducing smart contract functionality, enabling users and developers to access emerging sectors like decentralized finance (DeFi). Ethereum has facilitated the development of multi-billion dollar industries, including DeFi, play-to-earn crypto gaming, and the popular NFT market. Ether (ETH) is the native token of the Ethereum blockchain. It is used for paying transaction fees on the network, provide staking rewards after Ethereum moved to PoS, and serves as a currency exchange for digital assets such as NFTs. Ethereum has introduced token standards like ERC-20, ERC-721, and ERC-1155, which have facilitated the creation of fungible and non-fungible tokens. These standards have played a significant role in the growth of various industries, particularly the NFT market. The Ethereum Virtual Machine (EVM) is a vital component of the Ethereum blockchain, serving as the environment where Ethereum accounts and smart contracts reside. It functions as a decentralized computer, executing millions of projects maintained by interconnected nodes running Ethereum clients..",
+        "contacts": {
+          "web": "https://ethereum.org",
+          "tw": "https://twitter.com/ethereum",
+          "tg": "",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "ETH",
+        "name": "以太坊",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2014-07-24",
+        "whitepaper": "https://ethereum.org/zh/whitepaper/",
+        "description": "以太坊 (ETH) 是一种去中心化的区块链网络。其原生代币 Ether (ETH) 既是数字支付方式，又是创建和部署去中心化应用 (DApps) 和智能合约的软件平台。作为市值第二大的加密货币，以太坊通过引入智能合约功能改变了行业格局，使用户和开发者能够进入去中心化金融 (DeFi) 等新兴领域。以太坊推动了包括 DeFi、玩赚加密游戏和热门的非同质化代币 (NFT) 市场在内的价值数十亿美元的行业的发展。Ether (ETH) 是以太坊区块链的原生代币。它用于支付网络上的交易手续费，提供 PoS 共识机制下的抵押奖励，并作为数字资产 (如NFT) 的货币交换媒介。以太坊引入了 ERC-20、ERC-721 和 ERC-1155 等代币标准，促进了可替代和非可替代代币的创建。这些标准在各个行业的增长中发挥了重要作用，尤其是 NFT 市场。以太坊虚拟机 (EVM) 是以太坊区块链的重要组成部分，作为以太坊账户和智能合约所驻留的环境。它充当一个分布式计算机，执行着由运行以太坊客户端的相互连接节点维护的数百万个项目。",
+        "contacts": {
+          "web": "https://ethereum.org",
+          "tw": "https://twitter.com/ethereum",
+          "tg": "",
+          "mdao": ""
+        }
+      }
+    },
+    "BNB": {
+      "symbol": "BNB",
+      "available": true,
+      "en": {
+        "symbol": "BNB",
+        "name": "BNB",
+        "precision": 8,
+        "blockchain": "BNB Smart Chain",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2017-07-26",
+        "whitepaper": "",
+        "description": "$BNB powers the Binance ecosystem and is the native asset of the Binance Chain. BNB is a cryptocurrency created in June 2017, launched during an ICO in July, and initially issued as an ERC-20 token. Designed to be used for a fee reduction on the Binance exchange, its scope was extended over the years.",
+        "contacts": {
+          "web": "https://binance.com",
+          "tw": "https://twitter.com/binance",
+          "tg": "https://t.me/BNBchaincommunity",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "BNB",
+        "name": "BNB",
+        "precision": 8,
+        "blockchain": "BNB Smart Chain",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2017-07-26",
+        "whitepaper": "",
+        "description": "$BNB 支持 Binance 生态系统，是 Binance 链的原生资产。BNB 是一种数字货币，创建于 2017 年 6 月，在 2017 年 7 月的 ICO 期间推出，最初作为 ERC-20 代币发行。它最初设计用于在 Binance 交易所减免费用，多年来使用范围不断扩大。",
+        "contacts": {
+          "web": "https://binance.com",
+          "tw": "https://twitter.com/binance",
+          "tg": "https://t.me/BNBchaincommunity",
+          "mdao": ""
+        }
+      }
+    },
+    "LTC": {
+      "symbol": "LTC",
+      "available": true,
+      "en": {
+        "symbol": "LTC",
+        "name": "Litecoin",
+        "precision": 8,
+        "blockchain": "Litecoin",
+        "token_contract": "flon.mtoken",
+        "description": "Litecoin is an open-source, peer-to-peer digital currency. LTC is the native asset of the Litecoin network, used to transfer value without a central intermediary.",
+        "contacts": {
+          "web": "https://litecoin.org/"
+        }
+      },
+      "zh": {
+        "symbol": "LTC",
+        "name": "莱特币",
+        "precision": 8,
+        "blockchain": "Litecoin",
+        "token_contract": "flon.mtoken",
+        "description": "莱特币是开源的点对点数字货币。LTC 是 Litecoin 网络的原生资产，可用于无需中心化中介的价值转移。",
+        "contacts": {
+          "web": "https://litecoin.org/"
+        }
+      }
+    },
+    "BCH": {
+      "symbol": "BCH",
+      "available": true,
+      "en": {
+        "symbol": "BCH",
+        "name": "Bitcoin Cash",
+        "precision": 8,
+        "blockchain": "Bitcoin Cash",
+        "token_contract": "flon.mtoken",
+        "description": "Bitcoin Cash is a peer-to-peer electronic cash network. BCH is its native cryptocurrency, designed for payments between users.",
+        "contacts": {
+          "web": "https://bitcoincash.org/"
+        }
+      },
+      "zh": {
+        "symbol": "BCH",
+        "name": "比特币现金",
+        "precision": 8,
+        "blockchain": "Bitcoin Cash",
+        "token_contract": "flon.mtoken",
+        "description": "比特币现金是点对点电子现金网络。BCH 是该网络的原生加密货币，用于用户之间的支付。",
+        "contacts": {
+          "web": "https://bitcoincash.org/"
+        }
+      }
+    },
+    "XRP": {
+      "symbol": "XRP",
+      "available": true,
+      "en": {
+        "symbol": "XRP",
+        "name": "XRP",
+        "precision": 8,
+        "blockchain": "XRP Ledger",
+        "token_contract": "flon.mtoken",
+        "description": "XRP is the native digital asset of the XRP Ledger, an open-source blockchain. It is used for ledger transaction costs and can be transferred directly between accounts.",
+        "contacts": {
+          "web": "https://xrpl.org/"
+        }
+      },
+      "zh": {
+        "symbol": "XRP",
+        "name": "XRP",
+        "precision": 8,
+        "blockchain": "XRP Ledger",
+        "token_contract": "flon.mtoken",
+        "description": "XRP 是开源区块链 XRP Ledger 的原生数字资产，可用于支付账本交易费用，也可在账户之间直接转移。",
+        "contacts": {
+          "web": "https://xrpl.org/"
+        }
+      }
+    },
+    "ADA": {
+      "symbol": "ADA",
+      "available": true,
+      "en": {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "precision": 8,
+        "blockchain": "Cardano",
+        "token_contract": "flon.mtoken",
+        "description": "ADA is the native currency of the Cardano blockchain. It can be transferred between users and delegated to stake pools to participate in network staking.",
+        "contacts": {
+          "web": "https://cardano.org/"
+        }
+      },
+      "zh": {
+        "symbol": "ADA",
+        "name": "Cardano",
+        "precision": 8,
+        "blockchain": "Cardano",
+        "token_contract": "flon.mtoken",
+        "description": "ADA 是 Cardano 区块链的原生货币，可在用户之间转移，也可委托给质押池参与网络质押。",
+        "contacts": {
+          "web": "https://cardano.org/"
+        }
+      }
+    },
+    "DOT": {
+      "symbol": "DOT",
+      "available": true,
+      "en": {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "precision": 8,
+        "blockchain": "polkadot",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-8-22",
+        "whitepaper": "",
+        "description": "Often referred to as the Blockchain of Blockchains, Polkadot is a next-gen Layer-0 meta protocol and an open-source blockchain launched in May 2020 to realize the broader vision of a secure, resilient, and fair Web3. DOT is the native coin and governance token.",
+        "contacts": {
+          "web": "https://polkadot.network/",
+          "tw": "https://twitter.com/Polkadot",
+          "tg": "https://t.me/PolkadotOfficial",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "DOT",
+        "name": "Polkadot",
+        "precision": 8,
+        "blockchain": "polkadot",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-8-22",
+        "whitepaper": "",
+        "description": "Polkadot 通常被称为“区块链中的区块链”，是 2020 年 5 月推出的下一代 Layer-0 协议和开源区块链，以实现安全、有弹性和公平的 Web3 这一更广阔的愿景。DOT 是其原生代币和治理代币。",
+        "contacts": {
+          "web": "https://polkadot.network/",
+          "tw": "https://twitter.com/Polkadot",
+          "tg": "https://t.me/PolkadotOfficial",
+          "mdao": ""
+        }
+      }
+    },
+    "SOL": {
+      "symbol": "SOL",
+      "available": true,
+      "en": {
+        "symbol": "SOL",
+        "name": "Solana",
+        "precision": 8,
+        "blockchain": "Solana",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-03-23",
+        "whitepaper": "https://solana.com/solana-whitepaper.pdf",
+        "description": "Solana is a high-performance blockchain platform committed to providing fast, secure, and scalable solutions for decentralized applications and cryptocurrencies. The platform utilizes an innovative consensus algorithm called Proof of History (PoH) that can handle tens of thousands of transactions per second (TPS) while maintaining decentralization and security. Overall, Solana aims to achieve mass adoption of blockchain through its unique technological advantages, catering to various complex decentralized applications and global financial systems.",
+        "contacts": {
+          "web": "https://solana.com/",
+          "tw": "https://twitter.com/solana",
+          "tg": "https://t.me/solana",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "SOL",
+        "name": "Solana",
+        "precision": 8,
+        "blockchain": "Solana",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-03-23",
+        "whitepaper": "https://solana.com/solana-whitepaper.pdf",
+        "description": "Solana 是一种高性能的区块链平台，致力于为去中心化应用和加密货币提供快速、安全和可扩展的解决方案。该平台采用了创新的共识算法——Proof of History (PoH)，可以处理高达数万笔交易每秒 (TPS)，同时保持了去中心化和安全性。总的来说，Solana 的目标是通过其独特的技术优势，实现区块链的大规模采用，服务于各种复杂的去中心化应用和全球金融系统。",
+        "contacts": {
+          "web": "https://solana.com/",
+          "tw": "https://twitter.com/solana",
+          "tg": "https://t.me/solana",
+          "mdao": ""
+        }
+      }
+    },
+    "TRX": {
+      "symbol": "TRX",
+      "available": true,
+      "en": {
+        "symbol": "TRX",
+        "name": "TRON",
+        "precision": 8,
+        "blockchain": "TRON",
+        "token_contract": "flon.mtoken",
+        "description": "TRX is the native asset of the TRON network. It is used for value transfers, network resources and participation in staking and voting.",
+        "contacts": {
+          "web": "https://tron.network/"
+        }
+      },
+      "zh": {
+        "symbol": "TRX",
+        "name": "波场",
+        "precision": 8,
+        "blockchain": "TRON",
+        "token_contract": "flon.mtoken",
+        "description": "TRX 是 TRON（波场）网络的原生资产，用于价值转移、网络资源以及参与质押和投票。",
+        "contacts": {
+          "web": "https://tron.network/"
+        }
+      }
+    },
+    "AVAX": {
+      "symbol": "AVAX",
+      "available": true,
+      "en": {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "precision": 8,
+        "blockchain": "Avalanche",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-09-22",
+        "whitepaper": "https://www.avalabs.org/whitepapers",
+        "description": "Avalanche is an open-source blockchain platform that provides highly scalable, fast, and secure solutions aimed at optimizing decentralized applications (dApps), enterprise blockchain solutions, and next-generation financial assets. It utilizes an innovative consensus mechanism called the Avalanche protocol, which enables transaction confirmations in a matter of seconds without sacrificing decentralization principles. Overall, Avalanche aims to serve as a bridge for global digital asset and decentralized application interaction, facilitating the creation and launch of new financial products and services.",
+        "contacts": {
+          "web": "https://avax.network",
+          "tw": "https://twitter.com/Avax",
+          "tg": "https://t.me/avalancheavax",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "AVAX",
+        "name": "Avalanche",
+        "precision": 8,
+        "blockchain": "Avalanche",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-09-22",
+        "whitepaper": "https://www.avalabs.org/whitepapers",
+        "description": "Avalanche 是一个开放源代码的区块链平台，提供了高度可扩展、快速且安全的解决方案，旨在优化去中心化应用 (dApps)、企业区块链解决方案和新一代金融资产。它采用了一种创新的共识机制，名为 Avalanche 协议，能够在几秒钟内完成交易确认，且不牺牲去中心化的原则。总的来说，Avalanche 的目标是成为一个能够促进全球数字资产和去中心化的应用交互的桥梁，创建和启动新的金融产品和服务。",
+        "contacts": {
+          "web": "https://avax.network",
+          "tw": "https://twitter.com/Avax",
+          "tg": "https://t.me/avalancheavax",
+          "mdao": ""
+        }
+      }
+    },
+    "UNI": {
+      "symbol": "UNI",
+      "available": true,
+      "en": {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "description": "UNI is the governance token introduced for the Uniswap protocol. UNI holders can participate in governance of the protocol and its community treasury.",
+        "contacts": {
+          "web": "https://uniswap.org/"
+        }
+      },
+      "zh": {
+        "symbol": "UNI",
+        "name": "Uniswap",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "description": "UNI 是 Uniswap 协议的治理代币。UNI 持有者可参与协议及社区金库的治理。",
+        "contacts": {
+          "web": "https://uniswap.org/"
+        }
+      }
+    },
+    "FIL": {
+      "symbol": "FIL",
+      "available": true,
+      "en": {
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "precision": 8,
+        "blockchain": "Filecoin",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-10-15",
+        "whitepaper": "https://filecoin.io/filecoin.pdf",
+        "description": "Filecoin is a distributed storage network that transforms file storage into an algorithmic marketplace, making storage and retrieval of files more open and optimized. Storage providers sell their unused disk space on the network and earn Filecoin tokens as rewards, while clients can use Filecoin tokens to purchase storage space or retrieve files from the network. Overall, Filecoin aims to establish a decentralized, efficient, and robust network to foster a more equitable market for data storage and retrieval.",
+        "contacts": {
+          "web": "https://linktr.ee/filecoinio",
+          "tw": "https://twitter.com/Filecoin",
+          "tg": "https://t.me/Filecoin",
+          "mdao": ""
+        }
+      },
+      "zh": {
+        "symbol": "FIL",
+        "name": "Filecoin",
+        "precision": 8,
+        "blockchain": "Filecoin",
+        "token_contract": "flon.mtoken",
+        "issue_date": "2020-10-15",
+        "whitepaper": "https://filecoin.io/filecoin.pdf",
+        "description": "Filecoin 是一种分布式存储网络，它将文件存储转变为了一个算法市场，使存储和检索文件变得更加开放和优化。存储提供者在网络上出售未使用的磁盘空间，获得 Filecoin 代币作为回报，而客户可以使用 Filecoin 代币购买存储空间或从网络中检索文件。总的来说，Filecoin 的目标是建立一个去中心化的、高效的和强大的网络，以促进更公平的数据存储和检索市场。",
+        "contacts": {
+          "web": "https://linktr.ee/filecoinio",
+          "tw": "https://twitter.com/Filecoin",
+          "tg": "https://t.me/Filecoin",
+          "mdao": ""
+        }
+      }
+    },
+    "FTT": {
+      "symbol": "FTT",
+      "available": true,
+      "en": {
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "description": "FTT is the exchange token originally issued by FTX. This entry identifies the historical asset and does not imply that former FTX exchange benefits or services remain available.",
+        "contacts": {}
+      },
+      "zh": {
+        "symbol": "FTT",
+        "name": "FTX Token",
+        "precision": 8,
+        "blockchain": "Ethereum",
+        "token_contract": "flon.mtoken",
+        "description": "FTT 是 FTX 曾发行的交易所代币。本条目用于识别这一历史资产，不代表原 FTX 交易所权益或服务仍然可用。",
+        "contacts": {}
+      }
+    },
+    "USDT": {
+      "symbol": "USDT",
+      "available": true,
+      "en": {
+        "symbol": "USDT",
+        "name": "USDT",
+        "precision": 6,
+        "blockchain": "FullOn",
+        "token_contract": "flon.mtoken",
+        "description": "USDT is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
+        "contacts": {}
+      },
+      "zh": {
+        "symbol": "USDT",
+        "name": "USDT",
+        "precision": 6,
+        "blockchain": "FullOn",
+        "token_contract": "flon.mtoken",
+        "description": "flon 主网资产 USDT。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
+        "contacts": {}
+      }
+    }
+  }
+}
