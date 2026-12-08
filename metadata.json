@@ -1,6 +1,6 @@
 {
   "repository": "tychefi/truedex-tokenlist",
-  "releaseVersion": "1.0.9",
+  "releaseVersion": "1.0.10",
   "tokens": {
     "ADA": {
       "symbol": "ADA",
@@ -346,28 +346,6 @@
           "web": "https://fullon.network/",
           "tw": "https://x.com/fullonlabs"
         }
-      }
-    },
-    "FTT": {
-      "symbol": "FTT",
-      "available": true,
-      "en": {
-        "symbol": "FTT",
-        "name": "FTX Token",
-        "precision": 8,
-        "blockchain": "Ethereum",
-        "token_contract": "flon.mtoken",
-        "description": "FTT is the exchange token originally issued by FTX. This entry identifies the historical asset and does not imply that former FTX exchange benefits or services remain available.",
-        "contacts": {}
-      },
-      "zh": {
-        "symbol": "FTT",
-        "name": "FTX Token",
-        "precision": 8,
-        "blockchain": "Ethereum",
-        "token_contract": "flon.mtoken",
-        "description": "FTT 是 FTX 曾发行的交易所代币。本条目用于识别这一历史资产，不代表原 FTX 交易所权益或服务仍然可用。",
-        "contacts": {}
       }
     },
     "LTC": {

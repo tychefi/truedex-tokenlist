@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.10 — 2026-12-08
+
+- Remove FTT English/Chinese profiles and exclude FTT from the generated runtime metadata catalog.
+- Preserve historical verification records. Sector visibility and other token profiles are unchanged.
+
 ## 1.0.9 — 2026-12-08
 
 - Enable only Mainstream, FullOn and Spark sectors; disable all other sector entries.

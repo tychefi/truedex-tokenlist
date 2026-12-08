@@ -2,7 +2,7 @@
 import json
 from pathlib import Path
 root = Path(__file__).resolve().parent.parent
-symbols = 'SING FLON BTC ETH BNB LTC BCH XRP ADA DOT SOL TRX AVAX UNI FIL FTT USDT'.split()
+symbols = 'SING FLON BTC ETH BNB LTC BCH XRP ADA DOT SOL TRX AVAX UNI FIL USDT'.split()
 symbols = sorted(set(symbols) | set(json.loads((root / 'ecosystems.json').read_text())['tokens']))
 fields = 'symbol name precision total_supply blockchain token_contract issue_date whitepaper description contacts'.split()
 tokens = {}
