@@ -5,7 +5,8 @@
     "blockchain": "Litecoin",
     "token_contract": "flon.mtoken",
     "contacts": {
-        "web": "https://litecoin.org/"
+        "web": "https://litecoin.org/",
+        "tw": "https://x.com/litecoin"
     },
     "description": "Litecoin is an open-source, peer-to-peer digital currency. LTC is the native asset of the Litecoin network, used to transfer value without a central intermediary.",
     "metadata_source": {
@@ -21,5 +22,13 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/litecoin",
+            "source": "https://litecoin.com/what-is-litecoin",
+            "basis": "Official Litecoin socials link",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
     }
 }

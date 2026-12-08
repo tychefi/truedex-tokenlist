@@ -9,7 +9,7 @@
     "whitepaper": "",
     "contacts": {
         "web": "https://binance.com",
-        "tw": "https://twitter.com/binance",
+        "tw": "https://x.com/BNBChain",
         "tg": "https://t.me/BNBchaincommunity",
         "mdao": ""
     },
@@ -75,5 +75,13 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/BNBChain",
+            "source": "https://www.bnbchain.org/",
+            "basis": "Official chain website; replaces exchange account",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
     }
 }

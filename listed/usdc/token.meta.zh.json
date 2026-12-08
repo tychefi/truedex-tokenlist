@@ -4,7 +4,9 @@
     "precision": 6,
     "blockchain": "FullOn",
     "token_contract": "flon.mtoken",
-    "contacts": {},
+    "contacts": {
+        "tw": "https://x.com/circle"
+    },
     "description": "flon 主网资产 USDC。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
     "icon_uri": "https://cdn.hufu.io/images/app/f0d3f4e5d9c368fbc444b466cc00f0d2.png",
     "asset_representations": [
@@ -95,5 +97,13 @@
         "precision": 6,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/circle",
+            "source": "https://www.circle.com/usdc",
+            "basis": "Issuer official website social link",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
     }
 }

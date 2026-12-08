@@ -1,19 +1,28 @@
 {
-  "symbol": "OP",
-  "name": "Optimism",
-  "blockchain": "Optimism",
-  "contacts": {
-    "web": "https://optimism.io/"
-  },
-  "description": "OP 是 Optimism Collective 的治理代币，持有者可委托投票权并参与 Token House 治理。OP 用于治理参与，与 OP Mainnet 用于支付 Gas 的 ETH 不同。",
-  "editorial_source": {
-    "sources": [
-      "https://optimism.io/faq"
-    ],
-    "reviewed_at": "2026-12-08T08:59:41.037809+00:00"
-  },
-  "market_data": {
-    "status": "unmapped",
-    "reason": "No live market-data integration or FullOn representation is inferred from network-group membership."
-  }
+    "symbol": "OP",
+    "name": "Optimism",
+    "blockchain": "Optimism",
+    "contacts": {
+        "web": "https://optimism.io/",
+        "tw": "https://x.com/Optimism"
+    },
+    "description": "OP 是 Optimism Collective 的治理代币，持有者可委托投票权并参与 Token House 治理。OP 用于治理参与，与 OP Mainnet 用于支付 Gas 的 ETH 不同。",
+    "editorial_source": {
+        "sources": [
+            "https://optimism.io/faq"
+        ],
+        "reviewed_at": "2026-12-08T08:59:41.037809+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "No live market-data integration or FullOn representation is inferred from network-group membership."
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/Optimism",
+            "source": "https://optimism.io/",
+            "basis": "Official website social link",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
+    }
 }

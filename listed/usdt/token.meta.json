@@ -4,7 +4,9 @@
     "precision": 6,
     "blockchain": "FullOn",
     "token_contract": "flon.mtoken",
-    "contacts": {},
+    "contacts": {
+        "tw": "https://x.com/tether"
+    },
     "description": "USDT is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
     "icon_uri": "https://cdn.hufu.io/images/app/f3210d2a9d4509066f3543ebfaf03dfb.png",
     "asset_representations": [
@@ -111,5 +113,13 @@
         "precision": 6,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-hufu-config/registry-snapshot.json"
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/tether",
+            "source": "https://tether.io/",
+            "basis": "Issuer official website social link",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
     }
 }

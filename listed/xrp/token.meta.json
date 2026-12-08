@@ -5,7 +5,8 @@
     "blockchain": "XRP Ledger",
     "token_contract": "flon.mtoken",
     "contacts": {
-        "web": "https://xrpl.org/"
+        "web": "https://xrpl.org/",
+        "tw": "https://x.com/XRPLF"
     },
     "description": "XRP is the native digital asset of the XRP Ledger, an open-source blockchain. It is used for ledger transaction costs and can be transferred directly between accounts.",
     "metadata_source": {
@@ -21,5 +22,13 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/XRPLF",
+            "source": "https://xrpl.org/community",
+            "basis": "Official ledger community page; foundation account, not a token issuer",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
     }
 }

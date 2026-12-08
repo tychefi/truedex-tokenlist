@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.8 — 2026-12-08
+
+- Add FullOn X account @fullonlabs as provided by the project owner.
+- Add reviewed project, issuer or foundation X links for ADA, ARB, LTC, OP, UNI, USDC, USDT and XRP.
+- Correct BNB social link from Binance exchange to BNB Chain.
+- Synchronize both locales and the runtime metadata aggregate, with source records for each account.
+
 ## 1.0.7 — 2026-12-08
 
 - Cover all 12 live HuFu network groups with explicitly reviewed representative assets and mainnet group provenance.

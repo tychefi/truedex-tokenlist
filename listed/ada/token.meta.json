@@ -5,7 +5,8 @@
     "blockchain": "Cardano",
     "token_contract": "flon.mtoken",
     "contacts": {
-        "web": "https://cardano.org/"
+        "web": "https://cardano.org/",
+        "tw": "https://x.com/Cardano"
     },
     "description": "ADA is the native currency of the Cardano blockchain. It can be transferred between users and delegated to stake pools to participate in network staking.",
     "metadata_source": {
@@ -21,5 +22,13 @@
         "precision": 8,
         "verification_source": "chain token stat table",
         "verification_record": "verification/2026-12-08-market-metadata/fullon-stats.json"
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/Cardano",
+            "source": "https://cardano.org/",
+            "basis": "Official website social link",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
     }
 }

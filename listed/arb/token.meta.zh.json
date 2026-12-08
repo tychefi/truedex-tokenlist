@@ -1,19 +1,28 @@
 {
-  "symbol": "ARB",
-  "name": "Arbitrum",
-  "blockchain": "Arbitrum One",
-  "contacts": {
-    "web": "https://arbitrum.io/"
-  },
-  "description": "ARB 是 Arbitrum 生态的治理代币，持有者可委托投票并参与 Arbitrum DAO 对协议与金库的决策。ARB 与 Arbitrum One 用于支付 Gas 的 ETH 不同。",
-  "editorial_source": {
-    "sources": [
-      "https://docs.arbitrum.foundation/why-governance"
-    ],
-    "reviewed_at": "2026-12-08T08:59:41.037809+00:00"
-  },
-  "market_data": {
-    "status": "unmapped",
-    "reason": "No live market-data integration or FullOn representation is inferred from network-group membership."
-  }
+    "symbol": "ARB",
+    "name": "Arbitrum",
+    "blockchain": "Arbitrum One",
+    "contacts": {
+        "web": "https://arbitrum.io/",
+        "tw": "https://x.com/arbitrum"
+    },
+    "description": "ARB 是 Arbitrum 生态的治理代币，持有者可委托投票并参与 Arbitrum DAO 对协议与金库的决策。ARB 与 Arbitrum One 用于支付 Gas 的 ETH 不同。",
+    "editorial_source": {
+        "sources": [
+            "https://docs.arbitrum.foundation/why-governance"
+        ],
+        "reviewed_at": "2026-12-08T08:59:41.037809+00:00"
+    },
+    "market_data": {
+        "status": "unmapped",
+        "reason": "No live market-data integration or FullOn representation is inferred from network-group membership."
+    },
+    "social_source": {
+        "x": {
+            "url": "https://x.com/arbitrum",
+            "source": "https://docs.arbitrum.foundation/",
+            "basis": "Official governance documentation footer",
+            "reviewed_at": "2026-12-08T10:25:46.773175+00:00"
+        }
+    }
 }

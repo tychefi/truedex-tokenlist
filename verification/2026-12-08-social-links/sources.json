@@ -1,0 +1,66 @@
+{
+  "reviewed_at": "2026-12-08T10:25:46.773175+00:00",
+  "updates": [
+    {
+      "symbol": "FLON",
+      "url": "https://x.com/fullonlabs",
+      "source": null,
+      "basis": "User-provided official FullOn X account"
+    },
+    {
+      "symbol": "ADA",
+      "url": "https://x.com/Cardano",
+      "source": "https://cardano.org/",
+      "basis": "Official website social link"
+    },
+    {
+      "symbol": "ARB",
+      "url": "https://x.com/arbitrum",
+      "source": "https://docs.arbitrum.foundation/",
+      "basis": "Official governance documentation footer"
+    },
+    {
+      "symbol": "BNB",
+      "url": "https://x.com/BNBChain",
+      "source": "https://www.bnbchain.org/",
+      "basis": "Official chain website; replaces exchange account"
+    },
+    {
+      "symbol": "LTC",
+      "url": "https://x.com/litecoin",
+      "source": "https://litecoin.com/what-is-litecoin",
+      "basis": "Official Litecoin socials link"
+    },
+    {
+      "symbol": "OP",
+      "url": "https://x.com/Optimism",
+      "source": "https://optimism.io/",
+      "basis": "Official website social link"
+    },
+    {
+      "symbol": "UNI",
+      "url": "https://x.com/Uniswap",
+      "source": "https://blog.uniswap.org/",
+      "basis": "Official blog Connect with us section"
+    },
+    {
+      "symbol": "USDC",
+      "url": "https://x.com/circle",
+      "source": "https://www.circle.com/usdc",
+      "basis": "Issuer official website social link"
+    },
+    {
+      "symbol": "USDT",
+      "url": "https://x.com/tether",
+      "source": "https://tether.io/",
+      "basis": "Issuer official website social link"
+    },
+    {
+      "symbol": "XRP",
+      "url": "https://x.com/XRPLF",
+      "source": "https://xrpl.org/community",
+      "basis": "Official ledger community page; foundation account, not a token issuer"
+    }
+  ],
+  "policy": "Use official project/issuer/foundation social links. Unconfirmed missing accounts remain blank. Existing unrelated fields remain unchanged."
+}

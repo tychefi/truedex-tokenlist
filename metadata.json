@@ -1,6 +1,6 @@
 {
   "repository": "tychefi/truedex-tokenlist",
-  "releaseVersion": "1.0.7",
+  "releaseVersion": "1.0.8",
   "tokens": {
     "ADA": {
       "symbol": "ADA",
@@ -13,7 +13,8 @@
         "token_contract": "flon.mtoken",
         "description": "ADA is the native currency of the Cardano blockchain. It can be transferred between users and delegated to stake pools to participate in network staking.",
         "contacts": {
-          "web": "https://cardano.org/"
+          "web": "https://cardano.org/",
+          "tw": "https://x.com/Cardano"
         }
       },
       "zh": {
@@ -24,7 +25,8 @@
         "token_contract": "flon.mtoken",
         "description": "ADA 是 Cardano 区块链的原生货币，可在用户之间转移，也可委托给质押池参与网络质押。",
         "contacts": {
-          "web": "https://cardano.org/"
+          "web": "https://cardano.org/",
+          "tw": "https://x.com/Cardano"
         }
       }
     },
@@ -37,7 +39,8 @@
         "blockchain": "Arbitrum One",
         "description": "ARB is the governance token of the Arbitrum ecosystem. Holders can delegate votes and participate in Arbitrum DAO decisions concerning the protocol and treasury. ARB is distinct from ETH used for gas on Arbitrum One.",
         "contacts": {
-          "web": "https://arbitrum.io/"
+          "web": "https://arbitrum.io/",
+          "tw": "https://x.com/arbitrum"
         }
       },
       "zh": {
@@ -46,7 +49,8 @@
         "blockchain": "Arbitrum One",
         "description": "ARB 是 Arbitrum 生态的治理代币，持有者可委托投票并参与 Arbitrum DAO 对协议与金库的决策。ARB 与 Arbitrum One 用于支付 Gas 的 ETH 不同。",
         "contacts": {
-          "web": "https://arbitrum.io/"
+          "web": "https://arbitrum.io/",
+          "tw": "https://x.com/arbitrum"
         }
       }
     },
@@ -126,7 +130,7 @@
         "description": "$BNB powers the Binance ecosystem and is the native asset of the Binance Chain. BNB is a cryptocurrency created in June 2017, launched during an ICO in July, and initially issued as an ERC-20 token. Designed to be used for a fee reduction on the Binance exchange, its scope was extended over the years.",
         "contacts": {
           "web": "https://binance.com",
-          "tw": "https://twitter.com/binance",
+          "tw": "https://x.com/BNBChain",
           "tg": "https://t.me/BNBchaincommunity",
           "mdao": ""
         }
@@ -142,7 +146,7 @@
         "description": "$BNB 支持 Binance 生态系统，是 Binance 链的原生资产。BNB 是一种数字货币，创建于 2017 年 6 月，在 2017 年 7 月的 ICO 期间推出，最初作为 ERC-20 代币发行。它最初设计用于在 Binance 交易所减免费用，多年来使用范围不断扩大。",
         "contacts": {
           "web": "https://binance.com",
-          "tw": "https://twitter.com/binance",
+          "tw": "https://x.com/BNBChain",
           "tg": "https://t.me/BNBchaincommunity",
           "mdao": ""
         }
@@ -326,7 +330,8 @@
         "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
         "description": "FLON is the native utility token of the FullOn layer-1 blockchain. FullOn focuses on scalable, interoperable infrastructure for Web3 applications, including music, digital assets and decentralized finance. FLON is used to obtain network resources for transactions and smart-contract execution and can be locked for block-producer voting under the network governance rules. FLON is issued by the flon.token contract on FullOn mainnet with 8 decimal places.",
         "contacts": {
-          "web": "https://fullon.network/"
+          "web": "https://fullon.network/",
+          "tw": "https://x.com/fullonlabs"
         }
       },
       "zh": {
@@ -338,7 +343,8 @@
         "whitepaper": "https://hub.flon.network/fullon.whitepaper.pdf",
         "description": "FLON 是 FullOn Layer-1 公链的原生功能型代币。FullOn 面向音乐、数字资产、去中心化金融等 Web3 应用，提供注重可扩展性和互操作性的基础设施。FLON 用于获取交易与智能合约执行所需的网络资源，也可按网络治理规则锁定参与区块生产者投票。FLON 在 FullOn 主网由 flon.token 合约发行，精度为 8 位。",
         "contacts": {
-          "web": "https://fullon.network/"
+          "web": "https://fullon.network/",
+          "tw": "https://x.com/fullonlabs"
         }
       }
     },
@@ -375,7 +381,8 @@
         "token_contract": "flon.mtoken",
         "description": "Litecoin is an open-source, peer-to-peer digital currency. LTC is the native asset of the Litecoin network, used to transfer value without a central intermediary.",
         "contacts": {
-          "web": "https://litecoin.org/"
+          "web": "https://litecoin.org/",
+          "tw": "https://x.com/litecoin"
         }
       },
       "zh": {
@@ -386,7 +393,8 @@
         "token_contract": "flon.mtoken",
         "description": "莱特币是开源的点对点数字货币。LTC 是 Litecoin 网络的原生资产，可用于无需中心化中介的价值转移。",
         "contacts": {
-          "web": "https://litecoin.org/"
+          "web": "https://litecoin.org/",
+          "tw": "https://x.com/litecoin"
         }
       }
     },
@@ -453,7 +461,8 @@
         "blockchain": "Optimism",
         "description": "OP is the governance token of the Optimism Collective. Holders can delegate voting power and participate in Token House governance. OP represents governance participation; it is distinct from ETH used for gas on OP Mainnet.",
         "contacts": {
-          "web": "https://optimism.io/"
+          "web": "https://optimism.io/",
+          "tw": "https://x.com/Optimism"
         }
       },
       "zh": {
@@ -462,7 +471,8 @@
         "blockchain": "Optimism",
         "description": "OP 是 Optimism Collective 的治理代币，持有者可委托投票权并参与 Token House 治理。OP 用于治理参与，与 OP Mainnet 用于支付 Gas 的 ETH 不同。",
         "contacts": {
-          "web": "https://optimism.io/"
+          "web": "https://optimism.io/",
+          "tw": "https://x.com/Optimism"
         }
       }
     },
@@ -565,7 +575,8 @@
         "token_contract": "flon.mtoken",
         "description": "UNI is the governance token introduced for the Uniswap protocol. UNI holders can participate in governance of the protocol and its community treasury.",
         "contacts": {
-          "web": "https://uniswap.org/"
+          "web": "https://uniswap.org/",
+          "tw": "https://x.com/Uniswap"
         }
       },
       "zh": {
@@ -576,7 +587,8 @@
         "token_contract": "flon.mtoken",
         "description": "UNI 是 Uniswap 协议的治理代币。UNI 持有者可参与协议及社区金库的治理。",
         "contacts": {
-          "web": "https://uniswap.org/"
+          "web": "https://uniswap.org/",
+          "tw": "https://x.com/Uniswap"
         }
       }
     },
@@ -590,7 +602,9 @@
         "blockchain": "FullOn",
         "token_contract": "flon.mtoken",
         "description": "USDC is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
-        "contacts": {}
+        "contacts": {
+          "tw": "https://x.com/circle"
+        }
       },
       "zh": {
         "symbol": "USDC",
@@ -599,7 +613,9 @@
         "blockchain": "FullOn",
         "token_contract": "flon.mtoken",
         "description": "flon 主网资产 USDC。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
-        "contacts": {}
+        "contacts": {
+          "tw": "https://x.com/circle"
+        }
       }
     },
     "USDT": {
@@ -612,7 +628,9 @@
         "blockchain": "FullOn",
         "token_contract": "flon.mtoken",
         "description": "USDT is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
-        "contacts": {}
+        "contacts": {
+          "tw": "https://x.com/tether"
+        }
       },
       "zh": {
         "symbol": "USDT",
@@ -621,7 +639,9 @@
         "blockchain": "FullOn",
         "token_contract": "flon.mtoken",
         "description": "flon 主网资产 USDT。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
-        "contacts": {}
+        "contacts": {
+          "tw": "https://x.com/tether"
+        }
       }
     },
     "WBNB": {
@@ -657,7 +677,8 @@
         "token_contract": "flon.mtoken",
         "description": "XRP is the native digital asset of the XRP Ledger, an open-source blockchain. It is used for ledger transaction costs and can be transferred directly between accounts.",
         "contacts": {
-          "web": "https://xrpl.org/"
+          "web": "https://xrpl.org/",
+          "tw": "https://x.com/XRPLF"
         }
       },
       "zh": {
@@ -668,7 +689,8 @@
         "token_contract": "flon.mtoken",
         "description": "XRP 是开源区块链 XRP Ledger 的原生数字资产，可用于支付账本交易费用，也可在账户之间直接转移。",
         "contacts": {
-          "web": "https://xrpl.org/"
+          "web": "https://xrpl.org/",
+          "tw": "https://x.com/XRPLF"
         }
       }
     }
