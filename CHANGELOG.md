@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0.1 — 2026-12-07
+## 1.0.1 — 2026-12-08
 
 - Classify SING into FullOn.
 - Add the reviewed Mainstream sector and its selected token memberships.
