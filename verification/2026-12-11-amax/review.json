@@ -1,0 +1,23 @@
+{
+  "reviewed_on": "2026-12-11",
+  "releaseVersion": "1.0.12",
+  "market_id": "amax.usdt",
+  "market_source": "Armonia",
+  "reference_url": "https://www.armonia.asia/exchange/AMAX/USDT",
+  "provider_symbol": "888.AMAXUSDT",
+  "exchange_id": 888,
+  "price_tick": "0.001",
+  "venue_identifier_basis": "Read-only verification reported by the frontend/backend integration task; reference page independently returned HTTP 200 here.",
+  "official_site": "https://amax.network/",
+  "official_links_asset": "https://amax.network/assets/index.1102f077.js",
+  "precision_source": "https://github.com/armoniax/amax.whitepaper/blob/main/amax.whitepaper-en.md",
+  "native_precision": 8,
+  "live_stat_verification": false,
+  "live_stat_failure": "api.amaxchain.io TLS connection failed during read-only requests",
+  "logo_sha256": "80127911eb9bb53d5a31ecac17261b26d02f300937325c65bab1a01bf848d113",
+  "logo_media_type": "image/jpeg",
+  "ecosystem": "amc",
+  "enabled_sectors_unchanged": true,
+  "display_only": true,
+  "backend_frontend_deployed_by_this_release": false
+}

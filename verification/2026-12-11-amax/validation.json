@@ -1,0 +1,17 @@
+{
+  "passed": true,
+  "releaseVersion": "1.0.12",
+  "markets": 23,
+  "enabledMarkets": 16,
+  "profiles": 24,
+  "unitTestsPassed": 10,
+  "existingMarketRowsPreserved": true,
+  "existingSectorFlagsPreserved": true,
+  "enabledSectors": [
+    "mainstream",
+    "fullon",
+    "spark"
+  ],
+  "logoCopiedWithoutModification": true,
+  "scope": "tokenlist configuration and data validation; no frontend/backend deployment or live trade execution"
+}

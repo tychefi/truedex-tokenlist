@@ -1,6 +1,6 @@
 {
   "repository": "tychefi/truedex-tokenlist",
-  "releaseVersion": "1.0.11",
+  "releaseVersion": "1.0.12",
   "tokens": {
     "ADA": {
       "symbol": "ADA",
@@ -28,6 +28,42 @@
           "web": "https://cardano.org/",
           "tw": "https://x.com/Cardano"
         }
+      }
+    },
+    "AMAX": {
+      "symbol": "AMAX",
+      "available": true,
+      "en": {
+        "symbol": "AMAX",
+        "name": "Armonia Meta Chain",
+        "precision": 8,
+        "blockchain": "Armonia Meta Chain",
+        "token_contract": "amax.token",
+        "whitepaper": "https://armonia-meta-chain-1.gitbook.io/amax-whitepaper",
+        "description": "AMAX is the native token of Armonia Meta Chain (AMC), the parent chain of the Armonia multichain platform. The platform is designed to support interoperable application chains and decentralized applications. AMAX is issued by the amax.token contract and is used within the Armonia ecosystem. The AMAX/USDT entry on TrueDEX displays reference market data from Armonia; listing this reference market does not enable TrueDEX trading or cross-chain deposits.",
+        "contacts": {
+          "web": "https://amax.network/",
+          "tw": "https://x.com/ArmoniaNetwork",
+          "tg": "https://t.me/Armonia_Meta_Chain",
+          "mdao": ""
+        },
+        "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg"
+      },
+      "zh": {
+        "symbol": "AMAX",
+        "name": "Armonia Meta Chain",
+        "precision": 8,
+        "blockchain": "Armonia Meta Chain",
+        "token_contract": "amax.token",
+        "whitepaper": "https://armonia-meta-chain-1.gitbook.io/amax-whitepaper",
+        "description": "AMAX 是 Armonia 多链平台母链 Armonia Meta Chain（AMC）的原生代币。该平台面向可互操作的应用链与去中心化应用，AMAX 由 amax.token 合约发行，用于 Armonia 生态。TrueDEX 的 AMAX/USDT 条目展示 Armonia 来源的参考行情；收录这一行情不代表开放 TrueDEX 交易或跨链充值。",
+        "contacts": {
+          "web": "https://amax.network/",
+          "tw": "https://x.com/ArmoniaNetwork",
+          "tg": "https://t.me/Armonia_Meta_Chain",
+          "mdao": ""
+        },
+        "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg"
       }
     },
     "ARB": {
@@ -133,7 +169,8 @@
           "tw": "https://x.com/BNBChain",
           "tg": "https://t.me/BNBchaincommunity",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/dapp/7db0e52184177d96d84b3934cb6744d6.png"
       },
       "zh": {
         "symbol": "BNB",
@@ -149,7 +186,8 @@
           "tw": "https://x.com/BNBChain",
           "tg": "https://t.me/BNBchaincommunity",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/dapp/7db0e52184177d96d84b3934cb6744d6.png"
       }
     },
     "BTC": {
@@ -169,7 +207,8 @@
           "tw": "https://twitter.com/Bitcoin",
           "tg": "",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/66ad3d953c45eefd139ec05dab80772d.jpg"
       },
       "zh": {
         "symbol": "BTC",
@@ -185,7 +224,8 @@
           "tw": "https://twitter.com/Bitcoin",
           "tg": "",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/66ad3d953c45eefd139ec05dab80772d.jpg"
       }
     },
     "CISUM": {
@@ -198,7 +238,8 @@
         "blockchain": "FullOn",
         "token_contract": "cisum.token",
         "description": "CISUM is a mainnet asset configured in HuFu on flon, with contract cisum.token and 4 decimals.",
-        "contacts": {}
+        "contacts": {},
+        "icon_uri": "https://cdn.hufu.io/images/app/b1637b8d5a7e52d1fda8218d3b1ca691.png"
       },
       "zh": {
         "symbol": "CISUM",
@@ -207,7 +248,8 @@
         "blockchain": "FullOn",
         "token_contract": "cisum.token",
         "description": "flon 主网资产 CISUM。HuFu 配置中的合约为 cisum.token，精度为 4 位。",
-        "contacts": {}
+        "contacts": {},
+        "icon_uri": "https://cdn.hufu.io/images/app/b1637b8d5a7e52d1fda8218d3b1ca691.png"
       }
     },
     "DOT": {
@@ -227,7 +269,8 @@
           "tw": "https://twitter.com/Polkadot",
           "tg": "https://t.me/PolkadotOfficial",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/dapp/25e35283282f5c746bc52969c782ccfe.png"
       },
       "zh": {
         "symbol": "DOT",
@@ -243,7 +286,8 @@
           "tw": "https://twitter.com/Polkadot",
           "tg": "https://t.me/PolkadotOfficial",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/dapp/25e35283282f5c746bc52969c782ccfe.png"
       }
     },
     "ETH": {
@@ -263,7 +307,8 @@
           "tw": "https://twitter.com/ethereum",
           "tg": "",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/dapp/5269ef83449b6246e9184f94587654ad.png"
       },
       "zh": {
         "symbol": "ETH",
@@ -279,7 +324,8 @@
           "tw": "https://twitter.com/ethereum",
           "tg": "",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/dapp/5269ef83449b6246e9184f94587654ad.png"
       }
     },
     "FIL": {
@@ -332,7 +378,8 @@
         "contacts": {
           "web": "https://fullon.network/",
           "tw": "https://x.com/fullonlabs"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/c68ebab7a1e74618506a0a1fabe54186.png"
       },
       "zh": {
         "symbol": "FLON",
@@ -345,7 +392,8 @@
         "contacts": {
           "web": "https://fullon.network/",
           "tw": "https://x.com/fullonlabs"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/c68ebab7a1e74618506a0a1fabe54186.png"
       }
     },
     "LTC": {
@@ -386,7 +434,8 @@
         "blockchain": "binance-smart-chain",
         "token_contract": "0x27080837E161D552Eb71b8bEDAfD61F30f63A398",
         "description": "MUSE is a mainnet asset configured in HuFu on binance-smart-chain, with contract 0x27080837E161D552Eb71b8bEDAfD61F30f63A398 and 8 decimals.",
-        "contacts": {}
+        "contacts": {},
+        "icon_uri": "https://cdn.hufu.io/images/app/98a99cb9ab85f73270765595cd068a82.png"
       },
       "zh": {
         "symbol": "MUSE",
@@ -395,7 +444,8 @@
         "blockchain": "binance-smart-chain",
         "token_contract": "0x27080837E161D552Eb71b8bEDAfD61F30f63A398",
         "description": "binance-smart-chain 主网资产 MUSE。HuFu 配置中的合约为 0x27080837E161D552Eb71b8bEDAfD61F30f63A398，精度为 8 位。",
-        "contacts": {}
+        "contacts": {},
+        "icon_uri": "https://cdn.hufu.io/images/app/98a99cb9ab85f73270765595cd068a82.png"
       }
     },
     "NEAR": {
@@ -466,7 +516,8 @@
         "description": "SING is the FRC-20 utility token of SING Global, a Web3 music ecosystem built on FullOn. It is designed for ecosystem payments, artist and fan incentives, and community governance. The ecosystem connects artists, music organizations, rights holders and fans through blockchain-based digital assets and music applications. SING is issued on FullOn by the sing.token contract with 8 decimal places.",
         "contacts": {
           "web": "https://singglobal.net/"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/c9ad1e62d624f9824bab5261d275cea3.png"
       },
       "zh": {
         "symbol": "SING",
@@ -477,7 +528,8 @@
         "description": "SING 是 SING Global 基于 FullOn 构建的 Web3 音乐生态的 FRC-20 功能型代币，设计用途包括生态支付、艺人与粉丝激励及社区治理。该生态通过链上数字资产和音乐应用连接艺人、音乐机构、版权持有人与粉丝。SING 在 FullOn 主网由 sing.token 合约发行，精度为 8 位。",
         "contacts": {
           "web": "https://singglobal.net/"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/c9ad1e62d624f9824bab5261d275cea3.png"
       }
     },
     "SOL": {
@@ -497,7 +549,8 @@
           "tw": "https://twitter.com/solana",
           "tg": "https://t.me/solana",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/cf360289edcc3be67707f7b458eb5cf6.png"
       },
       "zh": {
         "symbol": "SOL",
@@ -513,7 +566,8 @@
           "tw": "https://twitter.com/solana",
           "tg": "https://t.me/solana",
           "mdao": ""
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/cf360289edcc3be67707f7b458eb5cf6.png"
       }
     },
     "TRX": {
@@ -582,7 +636,8 @@
         "description": "USDC is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
         "contacts": {
           "tw": "https://x.com/circle"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/f0d3f4e5d9c368fbc444b466cc00f0d2.png"
       },
       "zh": {
         "symbol": "USDC",
@@ -593,7 +648,8 @@
         "description": "flon 主网资产 USDC。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
         "contacts": {
           "tw": "https://x.com/circle"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/f0d3f4e5d9c368fbc444b466cc00f0d2.png"
       }
     },
     "USDT": {
@@ -608,7 +664,8 @@
         "description": "USDT is a mainnet asset configured in HuFu on flon, with contract flon.mtoken and 6 decimals.",
         "contacts": {
           "tw": "https://x.com/tether"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/f3210d2a9d4509066f3543ebfaf03dfb.png"
       },
       "zh": {
         "symbol": "USDT",
@@ -619,7 +676,8 @@
         "description": "flon 主网资产 USDT。HuFu 配置中的合约为 flon.mtoken，精度为 6 位。",
         "contacts": {
           "tw": "https://x.com/tether"
-        }
+        },
+        "icon_uri": "https://cdn.hufu.io/images/app/f3210d2a9d4509066f3543ebfaf03dfb.png"
       }
     },
     "WBNB": {
@@ -632,7 +690,8 @@
         "blockchain": "binance-smart-chain",
         "token_contract": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
         "description": "As the native coin of Binance Chain, BNB has multiple use cases: fueling transactions on the Chain, paying for transaction fees on Binance Exchange, making in-store payments, and many more.",
-        "contacts": {}
+        "contacts": {},
+        "icon_uri": "https://cdn.hufu.io/dapp/2589597838b8b4e9a4b99ba59dc4bd3a.png"
       },
       "zh": {
         "symbol": "WBNB",
@@ -641,7 +700,8 @@
         "blockchain": "binance-smart-chain",
         "token_contract": "0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c",
         "description": "binance-smart-chain 主网资产 WBNB。HuFu 配置中的合约为 0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c，精度为 18 位。",
-        "contacts": {}
+        "contacts": {},
+        "icon_uri": "https://cdn.hufu.io/dapp/2589597838b8b4e9a4b99ba59dc4bd3a.png"
       }
     },
     "XRP": {

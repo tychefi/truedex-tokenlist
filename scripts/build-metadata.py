@@ -5,7 +5,7 @@ root = Path(__file__).resolve().parent.parent
 markets = json.loads((root / 'markets.json').read_text())
 symbols = {symbol for row in markets['markets'] for symbol in (row['base'], row['quote'])}
 symbols = sorted(symbols | set(json.loads((root / 'ecosystems.json').read_text())['tokens']))
-fields = 'symbol name precision total_supply blockchain token_contract issue_date whitepaper description contacts'.split()
+fields = 'symbol name precision total_supply blockchain token_contract issue_date whitepaper description contacts icon_uri'.split()
 tokens = {}
 for symbol in symbols:
     record = {'symbol': symbol, 'available': True}

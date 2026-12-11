@@ -1,17 +1,41 @@
 {
-    "symbol": "AMAX",
-    "name": "Armonia Meta Chain",
-    "precision": 6,
+  "symbol": "AMAX",
+  "name": "Armonia Meta Chain",
+  "blockchain": "Armonia Meta Chain",
+  "token_contract": "amax.token",
+  "contacts": {
+    "web": "https://amax.network/",
+    "tw": "https://x.com/ArmoniaNetwork",
+    "tg": "https://t.me/Armonia_Meta_Chain",
+    "mdao": ""
+  },
+  "description": "AMAX 是 Armonia 多链平台母链 Armonia Meta Chain（AMC）的原生代币。该平台面向可互操作的应用链与去中心化应用，AMAX 由 amax.token 合约发行，用于 Armonia 生态。TrueDEX 的 AMAX/USDT 条目展示 Armonia 来源的参考行情；收录这一行情不代表开放 TrueDEX 交易或跨链充值。",
+  "legacy_metadata": {
     "total_supply": "1,000,000,000",
-    "blockchain": "Armonia Meta Chain",
-    "token_contract": "amax.token",
-    "issue_date": "2022-04-08",
     "issue_price": 5.0,
-    "contacts": {
-        "web": "https://amax.network",
-        "tw": "https://twitter.com/Armonia_Network",
-        "tg": "https://t.me/ArmoniaMetaChain",
-        "mdao": ""
-    },
-    "description": "Armonia Meta Chain (AMC)是一条高度去中心化的公有区块链，通过子母链多链技术架构和全球独创APOS共识机制，实现安全且超强的并行处理能力，同时兼备极低的交易成本特性，以服务于未来数10亿全球用户为终极目标"
+    "issue_date": "2022-04-08",
+    "precision": 6,
+    "warning": "Historical tokenlist fields; old precision 6 is superseded by the official AMC specification (8). Historical supply is not current circulating supply."
+  },
+  "precision": 8,
+  "whitepaper": "https://armonia-meta-chain-1.gitbook.io/amax-whitepaper",
+  "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg",
+  "metadata_source": {
+    "kind": "official-project-documentation",
+    "sources": [
+      "https://amax.network/",
+      "https://github.com/armoniax/amax.whitepaper/blob/main/amax.whitepaper-en.md"
+    ],
+    "reviewed_on": "2026-12-11",
+    "precision_basis": "Official AMC whitepaper Basic Profile: amax.token, 8 decimals; consistent with Armonia contract source. Live RPC unavailable during this review; not a new on-chain stat verification."
+  },
+  "market_data": {
+    "price_source": "Armonia",
+    "reference_url": "https://www.armonia.asia/exchange/AMAX/USDT",
+    "provider_symbol": "888.AMAXUSDT",
+    "exchange_id": 888,
+    "price_tick": "0.001",
+    "status": "reference-only",
+    "integration_note": "Venue identifiers supplied by the frontend/backend integration task after its read-only source verification. No market feed or trading permission is provisioned by this metadata."
+  }
 }

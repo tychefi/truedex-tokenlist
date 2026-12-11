@@ -18,9 +18,23 @@ class MarketCatalogTests(unittest.TestCase):
 
     def test_current_listing_policy_and_candidate_separation(self):
         rows = self.validate()
-        self.assertEqual([r['base'] for r in rows if r['enabled']], 'SING FLON BTC ETH BNB LTC BCH XRP ADA DOT SOL TRX AVAX UNI FIL'.split())
+        self.assertEqual([r['base'] for r in rows if r['enabled']], 'SING FLON BTC ETH BNB LTC BCH XRP ADA DOT SOL TRX AVAX UNI FIL AMAX'.split())
         self.assertEqual({r['base'] for r in rows if not r['enabled']}, {'ARB', 'CISUM', 'MUSE', 'NEAR', 'OP', 'USDC', 'WBNB'})
         self.assertNotIn('FTT', {r['base'] for r in rows})
+
+    def test_amax_is_reference_only_and_does_not_enable_amc(self):
+        rows = self.validate()
+        amax = next(r for r in rows if r['id'] == 'amax.usdt')
+        self.assertEqual(amax, {'id': 'amax.usdt', 'base': 'AMAX', 'quote': 'USDT', 'enabled': True, 'order': 155})
+        sectors = json.loads((ROOT / 'ecosystems.json').read_text())
+        self.assertEqual(sectors['tokens']['AMAX']['ecosystems'], ['amc'])
+        self.assertEqual({s['id'] for s in sectors['ecosystems'] if s['enabled']}, {'mainstream', 'fullon', 'spark'})
+        for locale in ('en', 'zh'):
+            profile = self.tokens['AMAX'][locale]
+            self.assertEqual(profile['token_contract'], 'amax.token')
+            self.assertEqual(profile['precision'], 8)
+            self.assertEqual(profile['contacts']['tw'], 'https://x.com/ArmoniaNetwork')
+            self.assertTrue(profile['icon_uri'].endswith('/listed/amax/token.logo.jpg'))
 
     def test_duplicate_pair_rejected(self):
         self.data['markets'].append(copy.deepcopy(self.data['markets'][0]))

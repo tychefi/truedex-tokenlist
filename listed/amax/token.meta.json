@@ -1,17 +1,41 @@
 {
-    "symbol": "AMAX",
-    "name": "Armonia Meta Chain",
-    "precision": 6,
+  "symbol": "AMAX",
+  "name": "Armonia Meta Chain",
+  "blockchain": "Armonia Meta Chain",
+  "token_contract": "amax.token",
+  "contacts": {
+    "web": "https://amax.network/",
+    "tw": "https://x.com/ArmoniaNetwork",
+    "tg": "https://t.me/Armonia_Meta_Chain",
+    "mdao": ""
+  },
+  "description": "AMAX is the native token of Armonia Meta Chain (AMC), the parent chain of the Armonia multichain platform. The platform is designed to support interoperable application chains and decentralized applications. AMAX is issued by the amax.token contract and is used within the Armonia ecosystem. The AMAX/USDT entry on TrueDEX displays reference market data from Armonia; listing this reference market does not enable TrueDEX trading or cross-chain deposits.",
+  "legacy_metadata": {
     "total_supply": "1,000,000,000",
-    "blockchain": "Armonia Meta Chain",
-    "token_contract": "amax.token",
-    "issue_date": "2022-04-08",
     "issue_price": 5.0,
-    "contacts": {
-        "web": "https://amax.network",
-        "tw": "https://twitter.com/Armonia_Network",
-        "tg": "https://t.me/ArmoniaMetaChain",
-        "mdao": ""
-    },
-    "description": "The Most Pioneering Public Blockchain Armonia Meta Chain (AMC) is a highly decentralized public blockchain. Through mother-child multichain structure and pioneering APOS consensus mechanism, it strives to achieve reliable, strong parallel processing capability and extremely low transaction fee, with the ultimate goal of serving billions of global users in the future."
+    "issue_date": "2022-04-08",
+    "precision": 6,
+    "warning": "Historical tokenlist fields; old precision 6 is superseded by the official AMC specification (8). Historical supply is not current circulating supply."
+  },
+  "precision": 8,
+  "whitepaper": "https://armonia-meta-chain-1.gitbook.io/amax-whitepaper",
+  "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg",
+  "metadata_source": {
+    "kind": "official-project-documentation",
+    "sources": [
+      "https://amax.network/",
+      "https://github.com/armoniax/amax.whitepaper/blob/main/amax.whitepaper-en.md"
+    ],
+    "reviewed_on": "2026-12-11",
+    "precision_basis": "Official AMC whitepaper Basic Profile: amax.token, 8 decimals; consistent with Armonia contract source. Live RPC unavailable during this review; not a new on-chain stat verification."
+  },
+  "market_data": {
+    "price_source": "Armonia",
+    "reference_url": "https://www.armonia.asia/exchange/AMAX/USDT",
+    "provider_symbol": "888.AMAXUSDT",
+    "exchange_id": 888,
+    "price_tick": "0.001",
+    "status": "reference-only",
+    "integration_note": "Venue identifiers supplied by the frontend/backend integration task after its read-only source verification. No market feed or trading permission is provisioned by this metadata."
+  }
 }

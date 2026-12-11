@@ -20,7 +20,7 @@
 - `order` 是唯一非负整数，默认升序。用户主动选择涨跌幅或成交量排序时，只改变显示顺序，不改变候选集合。
 - 不包含 `tradingEnabled`、资产路由、合约地址或行情源配置。实际可交易能力以经过验证的后端/合约结果为准，不能从 enabled 推断。
 
-首次清单启用 15 个原有币对，保留原顺序：SING、FLON、BTC、ETH、BNB、LTC、BCH、XRP、ADA、DOT、SOL、TRX、AVAX、UNI、FIL，报价币均为 USDT。ARB、CISUM、MUSE、NEAR、OP、USDC、WBNB 对 USDT 是禁用候选。FTT 不收录。
+当前清单启用 16 个币对；其中保留原有 15 个币对顺序：SING、FLON、BTC、ETH、BNB、LTC、BCH、XRP、ADA、DOT、SOL、TRX、AVAX、UNI、FIL，报价币均为 USDT。AMAX/USDT 在 FIL 后以 order=155 加入，仅展示 Armonia 来源参考行情，不开放交易或跨链充值。ARB、CISUM、MUSE、NEAR、OP、USDC、WBNB 对 USDT 是禁用候选。FTT 不收录。
 
 ## 前端动态加载约定（需前端对话实施）
 
@@ -57,3 +57,11 @@ python3 -m unittest discover -s scripts -p 'test_*.py'
 VERSION、三个目录文件及对应标签必须同批发布。若 VERSION 先被看到、标签尚不可用，消费者保留缓存并允许重试。新版本有效后，后续上/下架不需要重建前端。
 
 接入首次仍需前端改造部署。验收至少覆盖：冷缓存、暖缓存、版本不变、版本更新、无效响应、离线保留；后端仍返回 FTT 时不出现 FTT；禁用/删除项目从列表/搜索/自选消失；启用但无行情的项目显示暂无行情且不可交易。此仓库发布不表示这些消费者改造已经部署。
+
+## AMAX/USDT 参考行情（1.0.12）
+
+`amax.usdt`（AMAX / USDT，enabled=true，order=155）只表示行情入口。消费者应使用 **Source=Armonia**，不是 Binance。对接任务已核实的场所标识为 `exchangeId=888`、`symbol=888.AMAXUSDT`，价格步长为 `0.001`；这些行情路由仍由后端配置，本仓库不增加交易授权字段。参考入口：https://www.armonia.asia/exchange/AMAX/USDT 。
+
+AMAX 为 AMC 原生资产，资料中的 `amax.token` 与 8 位精度描述该原生资产，不是 FullOn 映射资产配置，也不是价格小数位数。官方白皮书定义与原资料的精度 6 不一致，旧值保存在 legacy_metadata；本次未完成新的主网 stat 查询。
+
+AMAX 归属 `amc`，该版块仍为 disabled，不加入主流、FullOn 或 Spark。因此 AMAX 可出现在“全部”列表，AMC 筛选入口保持隐藏。More info 可读取双语资料、官网、白皮书、X、Telegram 及 icon_uri。原 .png 后缀图标实际是 JPEG；保留原文件以兼容旧消费者，新增相同字节的 .jpg 并通过不可变标签提供正确扩展名的图标地址。

@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.12 — 2026-12-11
+
+- Add enabled AMAX/USDT reference market (amax.usdt), with Armonia venue provenance; trading and cross-chain deposits remain outside this display catalog.
+- Refresh AMAX bilingual metadata, official project/social links and logo; correct native AMC precision to 8 from official documentation and isolate old undated financial fields.
+- Classify AMAX under the existing disabled AMC sector; preserve all other market definitions, sector flags and memberships.
+- Include optional registry icon_uri values in generated runtime profiles.
+
 ## 1.0.11 — 2026-12-08
 
 - Add an authoritative display-market catalog with explicit IDs, base/quote, enabled flags and ordering.

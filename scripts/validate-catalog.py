@@ -19,7 +19,7 @@ for symbol, membership in sectors['tokens'].items():
     if symbol not in metadata['tokens'] or not set(membership['ecosystems']) <= ids:
         raise ValueError('Unknown sector/profile reference: ' + symbol)
 # Detect stale generated content, not just a matching release number.
-fields = 'symbol name precision total_supply blockchain token_contract issue_date whitepaper description contacts'.split()
+fields = 'symbol name precision total_supply blockchain token_contract issue_date whitepaper description contacts icon_uri'.split()
 expected = {symbol for row in rows for symbol in (row['base'], row['quote'])} | set(sectors['tokens'])
 if set(metadata['tokens']) != expected:
     raise ValueError('Generated profile set differs from market/sector references')
