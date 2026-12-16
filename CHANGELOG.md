@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.13 — 2026-12-16
+
+- Identify the Armonia centralized exchange as the reference data source for AMAX/USDT in English and Chinese. Remove the trading and deposit disclaimer from both descriptions.
+- Keep market definitions, asset precision, logos and network permissions unchanged.
+
 ## 1.0.12 — 2026-12-11
 
 - Add enabled AMAX/USDT reference market (amax.usdt), with Armonia venue provenance; trading and cross-chain deposits remain outside this display catalog.

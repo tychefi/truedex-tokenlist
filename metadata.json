@@ -1,6 +1,6 @@
 {
   "repository": "tychefi/truedex-tokenlist",
-  "releaseVersion": "1.0.12",
+  "releaseVersion": "1.0.13",
   "tokens": {
     "ADA": {
       "symbol": "ADA",
@@ -47,7 +47,7 @@
           "tg": "https://t.me/Armonia_Meta_Chain",
           "mdao": ""
         },
-        "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg"
+        "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.13/listed/amax/token.logo.jpg"
       },
       "zh": {
         "symbol": "AMAX",
@@ -63,7 +63,7 @@
           "tg": "https://t.me/Armonia_Meta_Chain",
           "mdao": ""
         },
-        "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg"
+        "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.13/listed/amax/token.logo.jpg"
       }
     },
     "ARB": {

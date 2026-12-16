@@ -19,7 +19,7 @@
   },
   "precision": 8,
   "whitepaper": "https://armonia-meta-chain-1.gitbook.io/amax-whitepaper",
-  "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.12/listed/amax/token.logo.jpg",
+  "icon_uri": "https://raw.githubusercontent.com/tychefi/truedex-tokenlist/refs/tags/v1.0.13/listed/amax/token.logo.jpg",
   "metadata_source": {
     "kind": "official-project-documentation",
     "sources": [
