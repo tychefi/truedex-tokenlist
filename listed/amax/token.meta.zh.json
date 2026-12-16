@@ -9,7 +9,7 @@
     "tg": "https://t.me/Armonia_Meta_Chain",
     "mdao": ""
   },
-  "description": "AMAX 是 Armonia 多链平台母链 Armonia Meta Chain（AMC）的原生代币。该平台面向可互操作的应用链与去中心化应用，AMAX 由 amax.token 合约发行，用于 Armonia 生态。TrueDEX 的 AMAX/USDT 条目展示 Armonia 来源的参考行情；收录这一行情不代表开放 TrueDEX 交易或跨链充值。",
+  "description": "AMAX 是 Armonia 多链平台母链 Armonia Meta Chain（AMC）的原生代币。该平台面向可互操作的应用链与去中心化应用，AMAX 由 amax.token 合约发行，用于 Armonia 生态。TrueDEX 的 AMAX/USDT 条目展示来自 Armonia 中心化交易所的参考行情。",
   "legacy_metadata": {
     "total_supply": "1,000,000,000",
     "issue_price": 5.0,

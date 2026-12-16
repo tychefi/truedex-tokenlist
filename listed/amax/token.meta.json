@@ -9,7 +9,7 @@
     "tg": "https://t.me/Armonia_Meta_Chain",
     "mdao": ""
   },
-  "description": "AMAX is the native token of Armonia Meta Chain (AMC), the parent chain of the Armonia multichain platform. The platform is designed to support interoperable application chains and decentralized applications. AMAX is issued by the amax.token contract and is used within the Armonia ecosystem. The AMAX/USDT entry on TrueDEX displays reference market data from Armonia; listing this reference market does not enable TrueDEX trading or cross-chain deposits.",
+  "description": "AMAX is the native token of Armonia Meta Chain (AMC), the parent chain of the Armonia multichain platform. The platform is designed to support interoperable application chains and decentralized applications. AMAX is issued by the amax.token contract and is used within the Armonia ecosystem. The AMAX/USDT entry on TrueDEX displays reference market data from the Armonia centralized exchange.",
   "legacy_metadata": {
     "total_supply": "1,000,000,000",
     "issue_price": 5.0,
